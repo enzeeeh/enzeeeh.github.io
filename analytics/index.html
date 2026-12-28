@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Analytics, experiments &amp; surveys: Enzi Muzakki</title>
+<meta name="claude:search" content="A themed page of a data scientist&#x27;s portfolio covering analytics, experiments &amp; surveys. Visitors read each project&#x27;s problem, what was built, the result and the tools, with links to code or live demos where public. Ice-blue and ink design with a hot-pink accent.">
+<meta name="description" content="Dashboards people actually use, A/B tests you can trust, survey tables with significance tests, and forecasts with honest error bars.">
+<meta property="og:title" content="Analytics, experiments &amp; surveys: Enzi Muzakki">
+<meta property="og:description" content="Dashboards people actually use, A/B tests you can trust, survey tables with significance tests, and forecasts with honest error bars.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a class="brand" href="../index.html">Enzi Muzakki<span>.</span></a>
+<nav class="nav" aria-label="Main"><a href="../index.html#themes">Work</a><a href="../index.html#experience">Experience</a><a href="#contact">Contact</a></nav>
+<a class="btn hot" href="mailto:enzi.muzakki@gmail.com">Email me</a>
+</div></header>
+<main>
+<style>
+.tabs{border-bottom:1px solid var(--rule);background:var(--bg)}
+.tabs .wrap{display:flex;gap:6px;padding-block:10px;white-space:nowrap}
+.tabs a{text-decoration:none;font-size:14px;padding:9px 14px;border-radius:999px;flex:none}
+.tabs a:hover{background:var(--bg2)}
+.tabs a[aria-current]{background:var(--ink);color:var(--bg)}
+.thero{background:var(--band);color:var(--band-ink);padding:clamp(40px,6vw,72px) 0}
+.thero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px}
+.thero h1{color:var(--band-ink);max-width:14ch}
+.thero .lede{color:#c3dde7}
+.thero .stat{margin-top:28px;font:500 17px var(--head)}
+.thero .stat b{color:#ff6aa2;font-size:28px;margin-right:6px}
+.thero h2{font-size:20px;color:var(--band-ink);margin-bottom:12px}
+.thero ul{padding-left:1.1em}
+.thero li{margin:7px 0}
+.tnote{margin-top:16px;font-size:14px;color:#a9cbd8}
+.legend{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 8px}
+@media (max-width:860px){.thero .wrap{grid-template-columns:1fr}}
+</style>
+<nav class="tabs scroll" aria-label="Themes"><div class="wrap"><a href="../scraping/index.html">Data scraping &amp; automation</a><a href="../ai/index.html">LLM, RAG &amp; document AI</a><a href="../analytics/index.html" aria-current=page>Analytics, experiments &amp; surveys</a><a href="../risk/index.html">Fraud, risk &amp; anomaly detection</a><a href="../geo/index.html">Geospatial &amp; space</a><a href="../research/index.html">NLP &amp; research</a><a href="../engineering/index.html">Data engineering &amp; MLOps</a></div></nav>
+<section class="thero"><div class="wrap">
+<div>
+<h1>Analytics, experiments &amp; surveys</h1>
+<p class="lede">Dashboards people actually use, A/B tests you can trust, survey tables with significance tests, and forecasts with honest error bars.</p>
+<p class="stat"><b>12</b>projects here, 6 with public code or a live demo</p>
+</div>
+<div>
+<h2>What I can do for you</h2>
+<ul><li>Dashboards in Metabase, Tableau, Looker Studio or Streamlit</li><li>A/B test design and analysis: sample size, checks, multiple-testing correction</li><li>Survey tabulation: banner cross-tabs, top-2 box, significance letters, coded open ends</li><li>Cohort, retention and segmentation analysis</li><li>Forecasts with prediction intervals</li></ul>
+
+</div>
+</div></section>
+<section style="padding-top:40px"><div class="wrap">
+<div class="legend" aria-label="Labels used on projects"><span class="kind live">Live demo</span><span class="kind public">Code on GitHub</span><span class="kind company">Company project, code private</span><span class="kind request">Code on request</span></div>
+<article class="proj" id="ab-framework">
+<div class="side">
+<span class="kind public">Code on GitHub</span>
+<h3>A/B testing framework</h3>
+<span class="org">Personal, 2026</span>
+</div>
+<div class="main">
+<p class="sum">Checks an experiment&#x27;s data before trusting it, picks the right statistical test and turns results into a clear deploy or reject decision.</p>
+<div class="cols">
+<div><h4>What I built</h4><ul><li>Pre-checks: sample ratio mismatch, balance, stability, outliers, power</li><li>Chooses the test from the metric type; corrects for testing many metrics at once</li><li>Batch runner that writes a report for every experiment</li></ul></div>
+<div><h4>Result</h4><ul class="res"><li>5 experiments, about 102,000 sessions</li><li>Blocked a menu change that cut add-to-cart by 10.3%</li><li>8 of 18 metrics significant after correction</li></ul></div>
+</div>
+<ul class="stack" aria-label="Tools"><li>Python</li><li>SciPy</li><li>statsmodels</li><li>pandas</li></ul>
+<p class="links"><a class="btn line" href="https://github.com/enzeeeh/dec-ab-testing-project">View code</a></p>
+</div>
+</article><article class="proj" id="survey-tabs">
+<div class="side">
+<span class="kind request">Code on request</span>
+<h3>Survey tabulation and reporting</h3>
+<span class="org">Portfolio sample, 2026</span>
+</div>
+<div class="main">
+<p class="sum">Treats app reviews as a two-question survey and delivers what a research client expects: banner tables, significance letters, coded open ends and a short report.</p>
+<div class="cols">
+<div><h4>What I built</h4><ul><li>Handled a booster sample correctly so totals stay honest</li><li>13-topic codeframe for open answers, checked by hand</li><li>Cross-tabs with significance tests and live formulas in Google Sheets</li><li>A second demographic banner report on 243,787 records</li></ul></div>
+<div><h4>Result</h4><ul class="res"><li>19,286 responses across 9 apps; 88% of codes correct on manual check</li><li>15-slide report</li></ul></div>
+</div>
+<ul class="stack" aria-label="Tools"><li>Python</li><li>pandas</li><li>SciPy</li><li>Google Sheets</li><li>Google Slides</li></ul>
+<p class="private">Code and write-up available on request.</p>
+</div>
+</article><article class="proj" id="dashboards">
+<div class="side">
+<span class="kind company">Company project, code private</span>
+<h3>Business dashboards for insurance teams</h3>
+<span class="org">PT Lippo General Insurance, 2026</span>
+</div>
+<div class="main">
+<p class="sum">Dashboards and analysis for product, marketing, claims and legal teams: who uses the apps, who stays, and where claims look unusual.</p>
+<div class="cols">
+<div><h4>What I built</h4><ul><li>Claims fraud-monitoring dashboard by doctor, reimbursement, province and day</li><li>Activation, monthly active users and claims tracking for a health-benefit app</li><li>Cohort, retention and segmentation analyses for four digital products</li><li>Extended the data warehouse with new flags and company dimensions</li></ul></div>
+<div><h4>Result</h4><ul class="res"><li>90+ data requests and projects delivered within SLA in 2026</li></ul></div>
+</div>
+<ul class="stack" aria-label="Tools"><li>Metabase</li><li>SQL</li><li>BigQuery</li><li>AWS Athena</li><li>Python</li></ul>
+<p class="private">Built for my employer. Code and data stay private; happy to walk through the approach in a call.</p>
+</div>
+</article><article class="proj" id="food-prices">
+<div class="side">
+<span class="kind request">Code on request</span>
+<h3>R.A.D.A.R Pangan: food-price early warning</h3>
+<span class="org">Bank Indonesia hackathon (PIDI Digdaya), team lead for AI/ML, 2026</span>
+</div>
+<div class="main">
+<p class="sum">Forecasts food prices 7 and 14 days ahead with a range, and flags regions that need attention from inflation-control teams.</p>
+<div class="cols">
+<div><h4>What I built</h4><ul><li>Quantile forecasts (middle and 90th percentile) with LightGBM</li><li>Strict time-based validation: train to 2024, validate on 2025, test on 2026</li><li>Forecasts feed anomaly detection and an LLM that drafts the priority list</li></ul></div>
+<div><h4>Result</h4><ul class="res"><li>10.3% error (MAPE) at 7 days on the six most volatile commodities; 3.5% across 21 commodities</li></ul></div>
+</div>
+<ul class="stack" aria-label="Tools"><li>Python</li><li>LightGBM</li><li>SHAP</li><li>FastAPI</li><li>BigQuery</li><li>dbt</li></ul>
+<p class="private">Code and write-up available on request.</p>
+</div>
+</article><article class="proj" id="causal-lab">
+<div class="side">
+<span class="kind request">Code on request</span>
+<h3>When A/B tests and DiD go wrong: a simulation lab</h3>
+<span class="org">Personal, 2026</span>
+</div>
+<div class="main">
+<p class="sum">Breaks the assumptions behind two common methods on purpose to show how much each one misleads.</p>
+<div class="cols">
+<div><h4>What I built</h4><ul><li>Simulated broken parallel trends for difference-in-differences</li><li>Simulated users influencing each other in an A/B test</li></ul></div>
+<div><h4>Result</h4><ul class="res"><li>DiD absorbs an outside shock one-for-one; A/B bias is about −6% of the effect per 10% of users who interfere</li></ul></div>
+</div>
+<ul class="stack" aria-label="Tools"><li>Python</li><li>NumPy</li><li>statsmodels</li></ul>
+<p class="private">Code and write-up available on request.</p>
+</div>
+</article><article class="proj" id="take-home">
+<div class="side">
+<span class="kind public">Code on GitHub</span>
+<h3>Analysis case studies</h3>
+<span class="org">Hiring assessments, 2025</span>
+</div>
+<div class="main">
+<p class="sum">Three timed assessments: product metrics in SQL for a game-clip platform, a customer and shipment analysis, and a regression model across two laboratories.</p>
+<div class="cols">
+<div><h4>What I built</h4><ul><li>Defined and prioritised platform metrics, then wrote the SQL and charts for each</li><li>Customer, shipment and transaction analysis with SQL answers</li><li>Blood-nutrient prediction that first tested whether two labs measure differently</li></ul></div>
+<div><h4>Result</h4><ul class="res"><li>Each delivered with code, answers and a summary</li></ul></div>
+</div>
+<ul class="stack" aria-label="Tools"><li>SQL</li><li>Python</li><li>pandas</li><li>scikit-learn</li></ul>
+<p class="links"><a class="btn line" href="https://github.com/enzeeeh/eklipse-test">Game metrics</a><a class="btn line" href="https://github.com/enzeeeh/berka_test">Shipments</a><a class="btn line" href="https://github.com/enzeeeh/blood-nutrient-prediction">Lab regression</a></p>
+</div>
+</article><article class="proj" id="app-reviews">
+<div class="side">
+<span class="kind company">Company project, code private</span>
+<h3>App review and rating monitoring</h3>
+<span class="org">PT Lippo General Insurance, 2026</span>
+</div>
+<div class="main">
+<p class="sum">Tracks what customers say about four insurance apps on Google Play and the App Store, and raises an alert when something changes.</p>
+<div class="cols">
+<div><h4>What I built</h4><ul><li>Play Store and App Store scrapers into a database that never stores duplicates</li><li>Sentiment and an insurance-specific topic list, built to be explainable</li><li>Five alert rules: rating drop, 1-star spike, review surge, topic cluster, unanswered complaints</li><li>Static HTML dashboard, command-line tool and 17 tests</li></ul></div>
+<div><h4>Result</h4><ul class="res"><li>Found that Google Play splits reviews by language: one language returned only 804 of 1,258 reviews</li><li>Merging languages brought coverage to 100%</li></ul></div>
+</div>
+<ul class="stack" aria-label="Tools"><li>Python</li><li>google-play-scraper</li><li>iTunes API</li><li>SQLite</li><li>pytest</li></ul>
+<p class="private">Built for my employer. Code and data stay private; happy to walk through the approach in a call.</p>
+</div>
+</article><article class="proj" id="credit-risk">
+<div class="side">
+<span class="kind request">Code on request</span>
+<h3>Microfinance portfolio risk memo</h3>
+<span class="org">Hiring assessment, 2026</span>
+</div>
+<div class="main">
+<p class="sum">A board-level memo on why loan arrears were rising and what to do about it.</p>
+<div class="cols">
+<div><h4>What I built</h4><ul><li>Cohort analysis of loans by year and by grade</li><li>A 12-month projection if nothing changes</li></ul></div>
+<div><h4>Result</h4><ul class="res"><li>Loans 60+ days late rose from 18% to 28%</li><li>2020 cohorts were 34% overdue at six months, against about 14% for 2021</li><li>Recommended focused collections and pausing the riskiest grade</li></ul></div>
+</div>
+<ul class="stack" aria-label="Tools"><li>Python</li><li>pandas</li><li>SQL</li></ul>
+<p class="private">Code and write-up available on request.</p>
+</div>
+</article><article class="proj" id="spatial">
+<div class="side">
+<span class="kind live">Live demo</span>
+<h3>Where to invest: a 100-metre grid of two Indonesian districts</h3>
+<span class="org">Personal (started as a hiring challenge), 2026</span>
+</div>
+<div class="main">
+<p class="sum">Combines satellite imagery, night lights, population and zoning maps to show where real-estate demand is growing, then tests whether the answer survives different assumptions.</p>
+<div class="cols">
+<div><h4>What I built</h4><ul><li>397,649 grid cells scored for opportunity and constraint</li><li>500 stress tests with random weights; a cell counts only if it stays prime in 80% of them</li><li>Satellite check of the official zoning map, which flagged 113 of 1,684 zones</li><li>Interactive map in the browser and an investment memo</li></ul></div>
+<div><h4>Result</h4><ul class="res"><li>Overturned the &#x27;frontier grows faster&#x27; assumption: the city district&#x27;s population grows 3.9% a year against 0.9%</li><li>26,257 robust prime cells shortlisted (about 260 km²)</li></ul></div>
+</div>
+<ul class="stack" aria-label="Tools"><li>Python</li><li>GeoPandas</li><li>Rasterio</li><li>Earth Engine</li><li>MapLibre</li><li>PMTiles</li></ul>
+<p class="links"><a class="btn hot" href="https://enzeeeh.github.io/spasial-ds-study-challenge/map.html">Open the map</a><a class="btn line" href="https://enzeeeh.github.io/spasial-ds-study-challenge/">Project site</a><a class="btn line" href="https://github.com/enzeeeh/spasial-ds-study-challenge">View code</a></p>
+</div>
+</article><article class="proj" id="spacex">
+<div class="side">
+<span class="kind public">Code on GitHub</span>
+<h3>SpaceX Falcon 9 landing prediction</h3>
+<span class="org">Data science capstone, 2026</span>
+</div>
+<div class="main">
+<p class="sum">Analyses 101 Falcon 9 launches to predict whether the first stage lands, with a map of launch sites and a dashboard.</p>
+<div class="cols">
+<div><h4>What I built</h4><ul><li>SQL analysis, launch-site map and dashboard</li><li>Compared four classifiers</li></ul></div>
+<div><h4>Result</h4><ul class="res"><li>Logistic regression: 0.909 cross-validated accuracy, 0.933 on test</li></ul></div>
+</div>
+<ul class="stack" aria-label="Tools"><li>Python</li><li>SQL</li><li>Folium</li><li>Plotly Dash</li><li>scikit-learn</li></ul>
+<p class="links"><a class="btn line" href="https://github.com/enzeeeh/spacex-falcon9-capstone">View code</a></p>
+</div>
+</article><article class="proj" id="dagster">
+<div class="side">
+<span class="kind public">Code on GitHub</span>
+<h3>E-commerce sales pipeline</h3>
+<span class="org">Personal, 2025</span>
+</div>
+<div class="main">
+<p class="sum">Takes raw online-store sales files to a small warehouse and business tables, orchestrated and tested.</p>
+<div class="cols">
+<div><h4>What I built</h4><ul><li>Ingestion with business-rule validation</li><li>DuckDB warehouse and KPI tables</li><li>Dagster jobs with unit and integration tests</li></ul></div>
+<div><h4>Result</h4><ul class="res"><li>One command runs the pipeline from CSV to analysis tables</li></ul></div>
+</div>
+<ul class="stack" aria-label="Tools"><li>Python</li><li>Dagster</li><li>DuckDB</li><li>pytest</li></ul>
+<p class="links"><a class="btn line" href="https://github.com/enzeeeh/ecommerce-data-pipeline-dagster">View code</a></p>
+</div>
+</article><article class="proj" id="coal-etl">
+<div class="side">
+<span class="kind public">Code on GitHub</span>
+<h3>Coal production analytics pipeline</h3>
+<span class="org">AI engineer technical test, 2025</span>
+</div>
+<div class="main">
+<p class="sum">Combines production logs, equipment sensors and weather into daily mining metrics with a dashboard.</p>
+<div class="cols">
+<div><h4>What I built</h4><ul><li>ETL with data fixes and an anomaly log</li><li>Weather data from the Open-Meteo API</li><li>PostgreSQL storage and a Metabase dashboard, all in Docker</li></ul></div>
+<div><h4>Result</h4><ul class="res"><li>Daily production, quality, utilisation and fuel-efficiency metrics</li></ul></div>
+</div>
+<ul class="stack" aria-label="Tools"><li>Python</li><li>PostgreSQL</li><li>Docker</li><li>Metabase</li><li>Open-Meteo</li></ul>
+<p class="links"><a class="btn line" href="https://github.com/enzeeeh/synapsis-challege">View code</a></p>
+</div>
+</article>
+</div></section>
+</main>
+<section class="contact" id="contact"><div class="wrap grid">
+<div>
+<h2>Need data collected, cleaned or modelled?</h2>
+<p>Tell me what you have and what you need at the end. I reply within a day with a plan, a timeline and a price. Available for freelance projects and remote roles.</p>
+</div>
+<dl>
+<div><dt>Email</dt><dd><a href="mailto:enzi.muzakki@gmail.com">enzi.muzakki@gmail.com</a></dd></div>
+<div><dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/enzimuzakki/">linkedin.com/in/enzimuzakki</a></dd></div>
+<div><dt>GitHub</dt><dd><a href="https://github.com/enzeeeh">github.com/enzeeeh</a></dd></div>
+<div><dt>Based in</dt><dd>Indonesia (UTC+7), working remotely with clients anywhere</dd></div>
+</dl>
+</div></section>
+<footer><div class="wrap">
+<span>© 2026 Muhammad Enzi Muzakki</span>
+<span><a href="https://github.com/enzeeeh">GitHub</a> &nbsp; <a href="https://www.linkedin.com/in/enzimuzakki/">LinkedIn</a></span>
+</div></footer>
+</body>
+</html>

@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LLM, RAG &amp; document AI: Enzi Muzakki</title>
+<meta name="claude:search" content="A themed page of a data scientist&#x27;s portfolio covering llm, rag &amp; document ai. Visitors read each project&#x27;s problem, what was built, the result and the tools, with links to code or live demos where public. Ice-blue and ink design with a hot-pink accent.">
+<meta name="description" content="Assistants that answer from your own documents with citations, systems that read forms and invoices, and text classification that stays cheap at scale.">
+<meta property="og:title" content="LLM, RAG &amp; document AI: Enzi Muzakki">
+<meta property="og:description" content="Assistants that answer from your own documents with citations, systems that read forms and invoices, and text classification that stays cheap at scale.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a class="brand" href="../index.html">Enzi Muzakki<span>.</span></a>
+<nav class="nav" aria-label="Main"><a href="../index.html#themes">Work</a><a href="../index.html#experience">Experience</a><a href="#contact">Contact</a></nav>
+<a class="btn hot" href="mailto:enzi.muzakki@gmail.com">Email me</a>
+</div></header>
+<main>
+<style>
+.tabs{border-bottom:1px solid var(--rule);background:var(--bg)}
+.tabs .wrap{display:flex;gap:6px;padding-block:10px;white-space:nowrap}
+.tabs a{text-decoration:none;font-size:14px;padding:9px 14px;border-radius:999px;flex:none}
+.tabs a:hover{background:var(--bg2)}
+.tabs a[aria-current]{background:var(--ink);color:var(--bg)}
+.thero{background:var(--band);color:var(--band-ink);padding:clamp(40px,6vw,72px) 0}
+.thero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px}
+.thero h1{color:var(--band-ink);max-width:14ch}
+.thero .lede{color:#c3dde7}
+.thero .stat{margin-top:28px;font:500 17px var(--head)}
+.thero .stat b{color:#ff6aa2;font-size:28px;margin-right:6px}
+.thero h2{font-size:20px;color:var(--band-ink);margin-bottom:12px}
+.thero ul{padding-left:1.1em}
+.thero li{margin:7px 0}
+.tnote{margin-top:16px;font-size:14px;color:#a9cbd8}
+.legend{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 8px}
+@media (max-width:860px){.thero .wrap{grid-template-columns:1fr}}
+</style>
+<nav class="tabs scroll" aria-label="Themes"><div class="wrap"><a href="../scraping/index.html">Data scraping &amp; automation</a><a href="../ai/index.html" aria-current=page>LLM, RAG &amp; document AI</a><a href="../analytics/index.html">Analytics, experiments &amp; surveys</a><a href="../risk/index.html">Fraud, risk &amp; anomaly detection</a><a href="../geo/index.html">Geospatial &amp; space</a><a href="../research/index.html">NLP &amp; research</a><a href="../engineering/index.html">Data engineering &amp; MLOps</a></div></nav>
+<section class="thero"><div class="wrap">
+<div>
+<h1>LLM, RAG &amp; document AI</h1>
+<p class="lede">Assistants that answer from your own documents with citations, systems that read forms and invoices, and text classification that stays cheap at scale.</p>
+<p class="stat"><b>10</b>projects here, 2 with public code or a live demo</p>
+</div>
+<div>
+<h2>What I can do for you</h2>
+<ul><li>Question answering over your policies, regulations or catalogues (RAG) with sources shown</li><li>Extract fields from scanned or digital documents into a clean table, with a human review step</li><li>Classify or standardise messy free text, using rules first and an LLM only where needed</li><li>Measure answer quality, hallucinations and cost before anything goes live</li></ul>
+
+</div>
+</div></section>
+<section style="padding-top:40px"><div class="wrap">
+<div class="legend" aria-label="Labels used on projects"><span class="kind live">Live demo</span><span class="kind public">Code on GitHub</span><span class="kind company">Company project, code private</span><span class="kind request">Code on request</span></div>
+<article class="proj" id="drug-resolver">
+<div class="side">
+<span class="kind company">Company project, code private</span>
+<h3>Drug-name resolver for hospital invoices</h3>
+<span class="org">PT Lippo General Insurance, 2025–2026</span>
+</div>
+<div class="main">
+<p class="sum">Hospitals write the same medicine hundreds of ways. This system works out the real ingredient behind each invoice line, so prices can be compared across hospitals.</p>
+<div class="cols">
+<div><h4>What I built</h4><ul><li>Replaced an LLM-for-every-name approach with lookups against trusted sources: an online pharmacy catalogue, the national formulary and the national drug registry</li><li>Rules that strip noise words mined from the data itself, plus a fuzzy tier for typos</li><li>An LLM only for the leftover tail, with its answers marked as lower confidence</li><li>A guard that blocks any rule change that would merge two different ingredients</li><li>Runs weekly as a Docker job in Airflow, with a dashboard showing the source of every answer</li></ul></div>
+<div><h4>Result</h4><ul class="res"><li>1.58 million invoice lines, 304,347 different spellings</li><li>Ingredient groups cut from 270,645 to 2,050</li><li>66% of billed volume resolved with zero API calls</li><li>Fuzzy matching chosen over embeddings after a held-out test: 91–94% vs about 59% correct</li></ul></div>
+</div>
+<ul class="stack" aria-label="Tools"><li>Python</li><li>BigQuery</li><li>rapidfuzz</li><li>Groq</li><li>Streamlit</li><li>Airflow</li><li>Docker</li><li>GitLab CI</li></ul>
+<p class="private">Built for my employer. Code and data stay private; happy to walk through the approach in a call.</p>
+</div>
+</article><article class="proj" id="claim-ocr">
+<div class="side">
+<span class="kind company">Company project, code private</span>
+<h3>Claim document extraction with human review</h3>
+<span class="org">PT Lippo General Insurance, 2025–2026</span>
+</div>
+<div class="main">
+<p class="sum">Reads insurance claim PDFs, from neat digital forms to 28-page scanned hospital bundles, into one standard table, and shows a reviewer only what needs checking.</p>
+<div class="cols">
+<div><h4>What I built</h4><ul><li>Detects the provider and claim type automatically</li><li>Digital forms parsed without AI in 1–4 seconds; scans read with Gemini using a fixed schema per page type</li><li>Validation rules for totals, dates and cross-references; uncertain fields are flagged, never guessed</li><li>Review app with the PDF beside editable fields, an audit trail and an accuracy dashboard</li></ul></div>
+<div><h4>Result</h4><ul class="res"><li>4 document formats in one pipeline</li><li>Test suite grown to 126 passing tests running in 75 seconds</li><li>Development complete; pilot on new claims next</li></ul></div>
+</div>
+<ul class="stack" aria-label="Tools"><li>Python</li><li>Gemini</li><li>PaddleOCR</li><li>PyMuPDF</li><li>Pydantic</li><li>Streamlit</li><li>BigQuery</li></ul>
+<p class="private">Built for my employer. Code and data stay private; happy to walk through the approach in a call.</p>
+</div>
+</article><article class="proj" id="policy-rag">
+<div class="side">
+<span class="kind company">Company project, code private</span>
+<h3>Policy clause assistant for customer service</h3>
+<span class="org">PT Lippo General Insurance, 2026</span>
+</div>
+<div class="main">
+<p class="sum">Lets customer-service agents ask about non-standard policy clauses in plain Indonesian and get an answer with the clause it came from.</p>
+<div class="cols">
+<div><h4>What I built</h4><ul><li>Hybrid search over about 6,000 clauses from 8 product lines: keyword (BM25) plus meaning-based vectors, then a reranker</li><li>FastAPI backend with caching, query checks and prompt-injection blocking</li><li>Compared local models, Vertex AI and Gemini Enterprise on speed, cost and licensing</li></ul></div>
+<div><h4>Result</h4><ul class="res"><li>Prototype with clause-level citations; 66 automated tests</li></ul></div>
+</div>
+<ul class="stack" aria-label="Tools"><li>Python</li><li>FastAPI</li><li>BM25</li><li>sentence-transformers</li><li>LLM</li><li>Streamlit</li></ul>
+<p class="private">Built for my employer. Code and data stay private; happy to walk through the approach in a call.</p>
+</div>
+</article><article class="proj" id="discount-extract">
+<div class="side">
+<span class="kind company">Company project, code private</span>
+<h3>Discount extraction from free-text remarks</h3>
+<span class="org">PT Lippo General Insurance, 2026</span>
+</div>
+<div class="main">
+<p class="sum">Pulls the old and new discount percentages out of thousands of free-text provider notes.</p>
+<div class="cols">
+<div><h4>What I built</h4><ul><li>A documented rule-based extractor with tests as the baseline</li><li>A Gemini version with de-duplication, batching of 20 texts per call and answer validation</li></ul></div>
+<div><h4>Result</h4><ul class="res"><li>Coverage rose from 54% (rules) to 94% (LLM) on 3,014 notes</li></ul></div>
+</div>
+<ul class="stack" aria-label="Tools"><li>Python</li><li>regex</li><li>Gemini</li><li>pandas</li></ul>
+<p class="private">Built for my employer. Code and data stay private; happy to walk through the approach in a call.</p>
+</div>
+</article><article class="proj" id="patih">
+<div class="side">
+<span class="kind request">Code on request</span>
+<h3>Patih: a zero-cost assistant for social-welfare regulations</h3>
+<span class="org">Personal, 2026</span>
+</div>
+<div class="main">
+<p class="sum">Answers questions about Indonesian social-welfare regulations with citations, built to run on free tiers only.</p>
+<div class="cols">
+<div><h4>What I built</h4><ul><li>Hybrid retrieval with parent-document chunks and reciprocal rank fusion</li><li>Falls back across four free LLM providers when one hits its rate limit</li><li>Citation whitelist and checks that the answer keeps the regulation&#x27;s entities and relations</li><li>Compressed embedder from 2.3 GB to 600 MB to fit one free server</li></ul></div>
+<div><h4>Result</h4><ul class="res"><li>Hard failures cut from 19 of 50 to 0 of 50 test questions</li><li>100% correct refusals; 95th-percentile answer time 4.3 seconds</li><li>31-page technical report</li></ul></div>
+</div>
+<ul class="stack" aria-label="Tools"><li>Python</li><li>BM25</li><li>multilingual-e5</li><li>Gemini</li><li>Groq</li><li>Chainlit</li><li>Langfuse</li></ul>
+<p class="private">Code and write-up available on request.</p>
+</div>
+</article><article class="proj" id="legal-qlora">
+<div class="side">
+<span class="kind request">Code on request</span>
+<h3>Fine-tuned legal chatbot for Indonesian labour law</h3>
+<span class="org">Dicoding course project, 2026</span>
+</div>
+<div class="main">
+<p class="sum">A small open model fine-tuned to answer in Indonesian, combined with search over four labour laws.</p>
+<div class="cols">
+<div><h4>What I built</h4><ul><li>QLoRA fine-tuning of Llama 3.1 8B on about 45,000 Indonesian instruction examples, plus GRPO rewards</li><li>Retrieval over four laws with FAISS and BM25, query expansion and a reranker</li></ul></div>
+<div><h4>Result</h4><ul class="res"><li>Fine-tuned model published on Hugging Face</li></ul></div>
+</div>
+<ul class="stack" aria-label="Tools"><li>Python</li><li>Unsloth</li><li>QLoRA</li><li>FAISS</li><li>BM25</li></ul>
+<p class="private">Code and write-up available on request.</p>
+</div>
+</article><article class="proj" id="symptom-bot">
+<div class="side">
+<span class="kind live">Live demo</span>
+<h3>Patient symptom triage chatbot</h3>
+<span class="org">Hacktiv8 course project, 2025</span>
+</div>
+<div class="main">
+<p class="sum">Guides a user through their symptoms and suggests how urgently to seek care, grounded in WHO and CDC guidelines.</p>
+<div class="cols">
+<div><h4>What I built</h4><ul><li>Step-by-step symptom collection and a 5-level triage scale</li><li>Hybrid retrieval over local medical guidelines plus live web research</li><li>Automatic fallback between Gemini models</li></ul></div>
+<div><h4>Result</h4><ul class="res"><li>Deployed as a public Streamlit app</li></ul></div>
+</div>
+<ul class="stack" aria-label="Tools"><li>Python</li><li>Gemini</li><li>RAG</li><li>Streamlit</li></ul>
+<p class="links"><a class="btn hot" href="https://patient-symptom-chatbot-enzimuzakki.streamlit.app/">Open the app</a><a class="btn line" href="https://github.com/enzeeeh/patient-symptom-chatbot">View code</a></p>
+</div>
+</article><article class="proj" id="semantic-search">
+<div class="side">
+<span class="kind public">Code on GitHub</span>
+<h3>Semantic product search with confidence scores</h3>
+<span class="org">Personal, 2025</span>
+</div>
+<div class="main">
+<p class="sum">Finds products from a natural-language request and returns structured results with a confidence score and the text each answer came from.</p>
+<div class="cols">
+<div><h4>What I built</h4><ul><li>Chunked product descriptions and generated embeddings</li><li>Confidence combines meaning similarity and matching filters (category, brand, price band)</li><li>Falls back to keyword search and relaxed filters when confidence is low</li></ul></div>
+<div><h4>Result</h4><ul class="res"><li>JSON-only answers with citations; tested pipeline</li></ul></div>
+</div>
+<ul class="stack" aria-label="Tools"><li>Python</li><li>sentence embeddings</li><li>BM25</li><li>pytest</li></ul>
+<p class="links"><a class="btn line" href="https://github.com/enzeeeh/sematic-search-rag">View code</a></p>
+</div>
+</article><article class="proj" id="sigap">
+<div class="side">
+<span class="kind request">Code on request</span>
+<h3>SIGAP: health-claim fraud detection proposal</h3>
+<span class="org">AI for public sector hackathon, 2026</span>
+</div>
+<div class="main">
+<p class="sum">A proposal for four cooperating AI agents and a knowledge graph to spot suspicious national health-insurance claims.</p>
+<div class="cols">
+<div><h4>What I built</h4><ul><li>Designed the agent roles, the graph and the review flow</li></ul></div>
+<div><h4>Result</h4><ul class="res"><li>Proposal and architecture document</li></ul></div>
+</div>
+<ul class="stack" aria-label="Tools"><li>Knowledge graph</li><li>LLM agents</li></ul>
+<p class="private">Code and write-up available on request.</p>
+</div>
+</article><article class="proj" id="ml-apps">
+<div class="side">
+<span class="kind request">Code on request</span>
+<h3>Machine learning inside apps</h3>
+<span class="org">Dicoding course projects, 2025–2026</span>
+</div>
+<div class="main">
+<p class="sum">The same idea delivered three ways: on a phone, in the browser and as a cloud API.</p>
+<div class="cols">
+<div><h4>What I built</h4><ul><li>Flutter food recogniser running a model on the phone, with recipe details from an LLM</li><li>Browser app running models offline with TensorFlow.js</li><li>Image-classification API on Google Cloud Run</li></ul></div>
+<div><h4>Result</h4><ul class="res"><li>Three deployed apps</li></ul></div>
+</div>
+<ul class="stack" aria-label="Tools"><li>Flutter</li><li>TensorFlow Lite</li><li>TensorFlow.js</li><li>Cloud Run</li></ul>
+<p class="private">Code and write-up available on request.</p>
+</div>
+</article>
+</div></section>
+</main>
+<section class="contact" id="contact"><div class="wrap grid">
+<div>
+<h2>Need data collected, cleaned or modelled?</h2>
+<p>Tell me what you have and what you need at the end. I reply within a day with a plan, a timeline and a price. Available for freelance projects and remote roles.</p>
+</div>
+<dl>
+<div><dt>Email</dt><dd><a href="mailto:enzi.muzakki@gmail.com">enzi.muzakki@gmail.com</a></dd></div>
+<div><dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/enzimuzakki/">linkedin.com/in/enzimuzakki</a></dd></div>
+<div><dt>GitHub</dt><dd><a href="https://github.com/enzeeeh">github.com/enzeeeh</a></dd></div>
+<div><dt>Based in</dt><dd>Indonesia (UTC+7), working remotely with clients anywhere</dd></div>
+</dl>
+</div></section>
+<footer><div class="wrap">
+<span>© 2026 Muhammad Enzi Muzakki</span>
+<span><a href="https://github.com/enzeeeh">GitHub</a> &nbsp; <a href="https://www.linkedin.com/in/enzimuzakki/">LinkedIn</a></span>
+</div></footer>
+</body>
+</html>

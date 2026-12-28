@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Geospatial &amp; space: Enzi Muzakki</title>
+<meta name="claude:search" content="A themed page of a data scientist&#x27;s portfolio covering geospatial &amp; space. Visitors read each project&#x27;s problem, what was built, the result and the tools, with links to code or live demos where public. Ice-blue and ink design with a hot-pink accent.">
+<meta name="description" content="Satellite, population and map data turned into decisions, with interactive maps anyone can open in a browser.">
+<meta property="og:title" content="Geospatial &amp; space: Enzi Muzakki">
+<meta property="og:description" content="Satellite, population and map data turned into decisions, with interactive maps anyone can open in a browser.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a class="brand" href="../index.html">Enzi Muzakki<span>.</span></a>
+<nav class="nav" aria-label="Main"><a href="../index.html#themes">Work</a><a href="../index.html#experience">Experience</a><a href="#contact">Contact</a></nav>
+<a class="btn hot" href="mailto:enzi.muzakki@gmail.com">Email me</a>
+</div></header>
+<main>
+<style>
+.tabs{border-bottom:1px solid var(--rule);background:var(--bg)}
+.tabs .wrap{display:flex;gap:6px;padding-block:10px;white-space:nowrap}
+.tabs a{text-decoration:none;font-size:14px;padding:9px 14px;border-radius:999px;flex:none}
+.tabs a:hover{background:var(--bg2)}
+.tabs a[aria-current]{background:var(--ink);color:var(--bg)}
+.thero{background:var(--band);color:var(--band-ink);padding:clamp(40px,6vw,72px) 0}
+.thero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px}
+.thero h1{color:var(--band-ink);max-width:14ch}
+.thero .lede{color:#c3dde7}
+.thero .stat{margin-top:28px;font:500 17px var(--head)}
+.thero .stat b{color:#ff6aa2;font-size:28px;margin-right:6px}
+.thero h2{font-size:20px;color:var(--band-ink);margin-bottom:12px}
+.thero ul{padding-left:1.1em}
+.thero li{margin:7px 0}
+.tnote{margin-top:16px;font-size:14px;color:#a9cbd8}
+.legend{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 8px}
+@media (max-width:860px){.thero .wrap{grid-template-columns:1fr}}
+</style>
+<nav class="tabs scroll" aria-label="Themes"><div class="wrap"><a href="../scraping/index.html">Data scraping &amp; automation</a><a href="../ai/index.html">LLM, RAG &amp; document AI</a><a href="../analytics/index.html">Analytics, experiments &amp; surveys</a><a href="../risk/index.html">Fraud, risk &amp; anomaly detection</a><a href="../geo/index.html" aria-current=page>Geospatial &amp; space</a><a href="../research/index.html">NLP &amp; research</a><a href="../engineering/index.html">Data engineering &amp; MLOps</a></div></nav>
+<section class="thero"><div class="wrap">
+<div>
+<h1>Geospatial &amp; space</h1>
+<p class="lede">Satellite, population and map data turned into decisions, with interactive maps anyone can open in a browser.</p>
+<p class="stat"><b>3</b>projects here, 3 with public code or a live demo</p>
+</div>
+<div>
+<h2>What I can do for you</h2>
+<ul><li>Grid-level scoring from satellite imagery, night lights and population data</li><li>Site selection and investment screening with stress-tested weights</li><li>Interactive web maps that need no installation</li><li>Orbital mechanics and satellite pass prediction</li></ul>
+
+</div>
+</div></section>
+<section style="padding-top:40px"><div class="wrap">
+<div class="legend" aria-label="Labels used on projects"><span class="kind live">Live demo</span><span class="kind public">Code on GitHub</span><span class="kind company">Company project, code private</span><span class="kind request">Code on request</span></div>
+<article class="proj" id="spatial">
+<div class="side">
+<span class="kind live">Live demo</span>
+<h3>Where to invest: a 100-metre grid of two Indonesian districts</h3>
+<span class="org">Personal (started as a hiring challenge), 2026</span>
+</div>
+<div class="main">
+<p class="sum">Combines satellite imagery, night lights, population and zoning maps to show where real-estate demand is growing, then tests whether the answer survives different assumptions.</p>
+<div class="cols">
+<div><h4>What I built</h4><ul><li>397,649 grid cells scored for opportunity and constraint</li><li>500 stress tests with random weights; a cell counts only if it stays prime in 80% of them</li><li>Satellite check of the official zoning map, which flagged 113 of 1,684 zones</li><li>Interactive map in the browser and an investment memo</li></ul></div>
+<div><h4>Result</h4><ul class="res"><li>Overturned the &#x27;frontier grows faster&#x27; assumption: the city district&#x27;s population grows 3.9% a year against 0.9%</li><li>26,257 robust prime cells shortlisted (about 260 km²)</li></ul></div>
+</div>
+<ul class="stack" aria-label="Tools"><li>Python</li><li>GeoPandas</li><li>Rasterio</li><li>Earth Engine</li><li>MapLibre</li><li>PMTiles</li></ul>
+<p class="links"><a class="btn hot" href="https://enzeeeh.github.io/spasial-ds-study-challenge/map.html">Open the map</a><a class="btn line" href="https://enzeeeh.github.io/spasial-ds-study-challenge/">Project site</a><a class="btn line" href="https://github.com/enzeeeh/spasial-ds-study-challenge">View code</a></p>
+</div>
+</article><article class="proj" id="satellite">
+<div class="side">
+<span class="kind live">Live demo</span>
+<h3>Satellite pass predictor</h3>
+<span class="org">Personal, 2025–2026</span>
+</div>
+<div class="main">
+<p class="sum">Enter your location and a satellite: the app tells you every time it passes overhead and how good each pass is. A study alongside shows when machine learning beats physics, and when it doesn&#x27;t.</p>
+<div class="cols">
+<div><h4>What I built</h4><ul><li>Orbit propagation with SGP4, five chart views and plain-English explanations</li><li>Measured how prediction error grows as orbit data ages</li><li>Tested several ML models against the physics model and kept only what helped</li></ul></div>
+<div><h4>Result</h4><ul class="res"><li>Error grows about 7 km a day as orbit data ages</li><li>Staleness classifier AUC 0.99; a simple baseline beat the error-correction model</li><li>41 tests</li></ul></div>
+</div>
+<ul class="stack" aria-label="Tools"><li>Python</li><li>SGP4</li><li>Plotly</li><li>Streamlit</li><li>scikit-learn</li><li>Groq</li></ul>
+<p class="links"><a class="btn hot" href="https://enzeeeh-satellite-project.streamlit.app/">Open the app</a><a class="btn line" href="https://enzeeeh.github.io/satellite-project/">Results page</a><a class="btn line" href="https://github.com/enzeeeh/satellite-project">View code</a></p>
+</div>
+</article><article class="proj" id="spacex">
+<div class="side">
+<span class="kind public">Code on GitHub</span>
+<h3>SpaceX Falcon 9 landing prediction</h3>
+<span class="org">Data science capstone, 2026</span>
+</div>
+<div class="main">
+<p class="sum">Analyses 101 Falcon 9 launches to predict whether the first stage lands, with a map of launch sites and a dashboard.</p>
+<div class="cols">
+<div><h4>What I built</h4><ul><li>SQL analysis, launch-site map and dashboard</li><li>Compared four classifiers</li></ul></div>
+<div><h4>Result</h4><ul class="res"><li>Logistic regression: 0.909 cross-validated accuracy, 0.933 on test</li></ul></div>
+</div>
+<ul class="stack" aria-label="Tools"><li>Python</li><li>SQL</li><li>Folium</li><li>Plotly Dash</li><li>scikit-learn</li></ul>
+<p class="links"><a class="btn line" href="https://github.com/enzeeeh/spacex-falcon9-capstone">View code</a></p>
+</div>
+</article>
+</div></section>
+</main>
+<section class="contact" id="contact"><div class="wrap grid">
+<div>
+<h2>Need data collected, cleaned or modelled?</h2>
+<p>Tell me what you have and what you need at the end. I reply within a day with a plan, a timeline and a price. Available for freelance projects and remote roles.</p>
+</div>
+<dl>
+<div><dt>Email</dt><dd><a href="mailto:enzi.muzakki@gmail.com">enzi.muzakki@gmail.com</a></dd></div>
+<div><dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/enzimuzakki/">linkedin.com/in/enzimuzakki</a></dd></div>
+<div><dt>GitHub</dt><dd><a href="https://github.com/enzeeeh">github.com/enzeeeh</a></dd></div>
+<div><dt>Based in</dt><dd>Indonesia (UTC+7), working remotely with clients anywhere</dd></div>
+</dl>
+</div></section>
+<footer><div class="wrap">
+<span>© 2026 Muhammad Enzi Muzakki</span>
+<span><a href="https://github.com/enzeeeh">GitHub</a> &nbsp; <a href="https://www.linkedin.com/in/enzimuzakki/">LinkedIn</a></span>
+</div></footer>
+</body>
+</html>

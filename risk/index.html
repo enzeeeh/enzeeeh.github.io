@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fraud, risk &amp; anomaly detection: Enzi Muzakki</title>
+<meta name="claude:search" content="A themed page of a data scientist&#x27;s portfolio covering fraud, risk &amp; anomaly detection. Visitors read each project&#x27;s problem, what was built, the result and the tools, with links to code or live demos where public. Ice-blue and ink design with a hot-pink accent.">
+<meta name="description" content="Finding suspicious behaviour when nobody has labelled it yet, and turning scores into a list investigators can actually work through.">
+<meta property="og:title" content="Fraud, risk &amp; anomaly detection: Enzi Muzakki">
+<meta property="og:description" content="Finding suspicious behaviour when nobody has labelled it yet, and turning scores into a list investigators can actually work through.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a class="brand" href="../index.html">Enzi Muzakki<span>.</span></a>
+<nav class="nav" aria-label="Main"><a href="../index.html#themes">Work</a><a href="../index.html#experience">Experience</a><a href="#contact">Contact</a></nav>
+<a class="btn hot" href="mailto:enzi.muzakki@gmail.com">Email me</a>
+</div></header>
+<main>
+<style>
+.tabs{border-bottom:1px solid var(--rule);background:var(--bg)}
+.tabs .wrap{display:flex;gap:6px;padding-block:10px;white-space:nowrap}
+.tabs a{text-decoration:none;font-size:14px;padding:9px 14px;border-radius:999px;flex:none}
+.tabs a:hover{background:var(--bg2)}
+.tabs a[aria-current]{background:var(--ink);color:var(--bg)}
+.thero{background:var(--band);color:var(--band-ink);padding:clamp(40px,6vw,72px) 0}
+.thero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px}
+.thero h1{color:var(--band-ink);max-width:14ch}
+.thero .lede{color:#c3dde7}
+.thero .stat{margin-top:28px;font:500 17px var(--head)}
+.thero .stat b{color:#ff6aa2;font-size:28px;margin-right:6px}
+.thero h2{font-size:20px;color:var(--band-ink);margin-bottom:12px}
+.thero ul{padding-left:1.1em}
+.thero li{margin:7px 0}
+.tnote{margin-top:16px;font-size:14px;color:#a9cbd8}
+.legend{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 8px}
+@media (max-width:860px){.thero .wrap{grid-template-columns:1fr}}
+</style>
+<nav class="tabs scroll" aria-label="Themes"><div class="wrap"><a href="../scraping/index.html">Data scraping &amp; automation</a><a href="../ai/index.html">LLM, RAG &amp; document AI</a><a href="../analytics/index.html">Analytics, experiments &amp; surveys</a><a href="../risk/index.html" aria-current=page>Fraud, risk &amp; anomaly detection</a><a href="../geo/index.html">Geospatial &amp; space</a><a href="../research/index.html">NLP &amp; research</a><a href="../engineering/index.html">Data engineering &amp; MLOps</a></div></nav>
+<section class="thero"><div class="wrap">
+<div>
+<h1>Fraud, risk &amp; anomaly detection</h1>
+<p class="lede">Finding suspicious behaviour when nobody has labelled it yet, and turning scores into a list investigators can actually work through.</p>
+<p class="stat"><b>6</b>projects here, 1 with public code or a live demo</p>
+</div>
+<div>
+<h2>What I can do for you</h2>
+<ul><li>Rule-based and machine-learning anomaly scoring without fraud labels</li><li>Risk tiers sized to how many cases your team can check</li><li>Explanations for each flagged case and monitoring dashboards</li><li>Real-time anomaly detection on sensor streams</li><li>Credit-risk and portfolio health analysis</li></ul>
+
+</div>
+</div></section>
+<section style="padding-top:40px"><div class="wrap">
+<div class="legend" aria-label="Labels used on projects"><span class="kind live">Live demo</span><span class="kind public">Code on GitHub</span><span class="kind company">Company project, code private</span><span class="kind request">Code on request</span></div>
+<article class="proj" id="trip-fraud">
+<div class="side">
+<span class="kind company">Company project, code private</span>
+<h3>Fraud detection for a driving-rewards app</h3>
+<span class="org">PT Lippo General Insurance, 2025–2026</span>
+</div>
+<div class="main">
+<p class="sum">Some users fake trips to earn rewards. With no confirmed fraud cases to learn from, this scores every user and gives investigators a short, explained list.</p>
+<div class="cols">
+<div><h4>What I built</h4><ul><li>Phase 1: four transparent rules, such as 200+ km recorded while GPS moved under 20 km</li><li>Phase 2: behaviour features per user and an ensemble of four anomaly detectors</li><li>Risk tiers sized to how many users investigators can check, with the top three reasons for each</li><li>Dashboard, monthly scoring and drift monitoring</li><li>Checked against cases annotated by the operations team and adjusted from their feedback</li></ul></div>
+<div><h4>Result</h4><ul class="res"><li>113,596 trips and 1,135 users scored</li><li>Red tier of 32 users for first review</li></ul></div>
+</div>
+<ul class="stack" aria-label="Tools"><li>Python</li><li>scikit-learn</li><li>Isolation Forest</li><li>LightGBM</li><li>DuckDB</li><li>Streamlit</li><li>Airflow</li></ul>
+<p class="private">Built for my employer. Code and data stay private; happy to walk through the approach in a call.</p>
+</div>
+</article><article class="proj" id="ics-stream">
+<div class="side">
+<span class="kind public">Code on GitHub</span>
+<h3>Real-time anomaly detection for industrial sensors</h3>
+<span class="org">ELTE MSc coursework, 2024</span>
+</div>
+<div class="main">
+<p class="sum">Streams industrial control-system sensor data through a live pipeline and flags unusual behaviour as it happens.</p>
+<div class="cols">
+<div><h4>What I built</h4><ul><li>Kafka producer and consumer with Spark Streaming, on the HAI industrial sensor dataset</li><li>LSTM and 1D-CNN detectors on the SWaT water-treatment testbed, tuned to keep false alarms low</li><li>Live charts in InfluxDB and Grafana</li></ul></div>
+<div><h4>Result</h4><ul class="res"><li>Working streaming pipeline from sensor file to live dashboard</li></ul></div>
+</div>
+<ul class="stack" aria-label="Tools"><li>Python</li><li>Kafka</li><li>Spark</li><li>TensorFlow</li><li>InfluxDB</li><li>Grafana</li><li>Docker</li></ul>
+<p class="links"><a class="btn line" href="https://github.com/enzeeeh/datastream_project">View code</a></p>
+</div>
+</article><article class="proj" id="credit-risk">
+<div class="side">
+<span class="kind request">Code on request</span>
+<h3>Microfinance portfolio risk memo</h3>
+<span class="org">Hiring assessment, 2026</span>
+</div>
+<div class="main">
+<p class="sum">A board-level memo on why loan arrears were rising and what to do about it.</p>
+<div class="cols">
+<div><h4>What I built</h4><ul><li>Cohort analysis of loans by year and by grade</li><li>A 12-month projection if nothing changes</li></ul></div>
+<div><h4>Result</h4><ul class="res"><li>Loans 60+ days late rose from 18% to 28%</li><li>2020 cohorts were 34% overdue at six months, against about 14% for 2021</li><li>Recommended focused collections and pausing the riskiest grade</li></ul></div>
+</div>
+<ul class="stack" aria-label="Tools"><li>Python</li><li>pandas</li><li>SQL</li></ul>
+<p class="private">Code and write-up available on request.</p>
+</div>
+</article><article class="proj" id="sigap">
+<div class="side">
+<span class="kind request">Code on request</span>
+<h3>SIGAP: health-claim fraud detection proposal</h3>
+<span class="org">AI for public sector hackathon, 2026</span>
+</div>
+<div class="main">
+<p class="sum">A proposal for four cooperating AI agents and a knowledge graph to spot suspicious national health-insurance claims.</p>
+<div class="cols">
+<div><h4>What I built</h4><ul><li>Designed the agent roles, the graph and the review flow</li></ul></div>
+<div><h4>Result</h4><ul class="res"><li>Proposal and architecture document</li></ul></div>
+</div>
+<ul class="stack" aria-label="Tools"><li>Knowledge graph</li><li>LLM agents</li></ul>
+<p class="private">Code and write-up available on request.</p>
+</div>
+</article><article class="proj" id="dashboards">
+<div class="side">
+<span class="kind company">Company project, code private</span>
+<h3>Business dashboards for insurance teams</h3>
+<span class="org">PT Lippo General Insurance, 2026</span>
+</div>
+<div class="main">
+<p class="sum">Dashboards and analysis for product, marketing, claims and legal teams: who uses the apps, who stays, and where claims look unusual.</p>
+<div class="cols">
+<div><h4>What I built</h4><ul><li>Claims fraud-monitoring dashboard by doctor, reimbursement, province and day</li><li>Activation, monthly active users and claims tracking for a health-benefit app</li><li>Cohort, retention and segmentation analyses for four digital products</li><li>Extended the data warehouse with new flags and company dimensions</li></ul></div>
+<div><h4>Result</h4><ul class="res"><li>90+ data requests and projects delivered within SLA in 2026</li></ul></div>
+</div>
+<ul class="stack" aria-label="Tools"><li>Metabase</li><li>SQL</li><li>BigQuery</li><li>AWS Athena</li><li>Python</li></ul>
+<p class="private">Built for my employer. Code and data stay private; happy to walk through the approach in a call.</p>
+</div>
+</article><article class="proj" id="food-prices">
+<div class="side">
+<span class="kind request">Code on request</span>
+<h3>R.A.D.A.R Pangan: food-price early warning</h3>
+<span class="org">Bank Indonesia hackathon (PIDI Digdaya), team lead for AI/ML, 2026</span>
+</div>
+<div class="main">
+<p class="sum">Forecasts food prices 7 and 14 days ahead with a range, and flags regions that need attention from inflation-control teams.</p>
+<div class="cols">
+<div><h4>What I built</h4><ul><li>Quantile forecasts (middle and 90th percentile) with LightGBM</li><li>Strict time-based validation: train to 2024, validate on 2025, test on 2026</li><li>Forecasts feed anomaly detection and an LLM that drafts the priority list</li></ul></div>
+<div><h4>Result</h4><ul class="res"><li>10.3% error (MAPE) at 7 days on the six most volatile commodities; 3.5% across 21 commodities</li></ul></div>
+</div>
+<ul class="stack" aria-label="Tools"><li>Python</li><li>LightGBM</li><li>SHAP</li><li>FastAPI</li><li>BigQuery</li><li>dbt</li></ul>
+<p class="private">Code and write-up available on request.</p>
+</div>
+</article>
+</div></section>
+</main>
+<section class="contact" id="contact"><div class="wrap grid">
+<div>
+<h2>Need data collected, cleaned or modelled?</h2>
+<p>Tell me what you have and what you need at the end. I reply within a day with a plan, a timeline and a price. Available for freelance projects and remote roles.</p>
+</div>
+<dl>
+<div><dt>Email</dt><dd><a href="mailto:enzi.muzakki@gmail.com">enzi.muzakki@gmail.com</a></dd></div>
+<div><dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/enzimuzakki/">linkedin.com/in/enzimuzakki</a></dd></div>
+<div><dt>GitHub</dt><dd><a href="https://github.com/enzeeeh">github.com/enzeeeh</a></dd></div>
+<div><dt>Based in</dt><dd>Indonesia (UTC+7), working remotely with clients anywhere</dd></div>
+</dl>
+</div></section>
+<footer><div class="wrap">
+<span>© 2026 Muhammad Enzi Muzakki</span>
+<span><a href="https://github.com/enzeeeh">GitHub</a> &nbsp; <a href="https://www.linkedin.com/in/enzimuzakki/">LinkedIn</a></span>
+</div></footer>
+</body>
+</html>

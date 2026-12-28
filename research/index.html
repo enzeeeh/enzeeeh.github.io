@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NLP &amp; research: Enzi Muzakki</title>
+<meta name="claude:search" content="A themed page of a data scientist&#x27;s portfolio covering nlp &amp; research. Visitors read each project&#x27;s problem, what was built, the result and the tools, with links to code or live demos where public. Ice-blue and ink design with a hot-pink accent.">
+<meta name="description" content="Text mining and measured evaluation: what a method really does, compared against a baseline, written up clearly.">
+<meta property="og:title" content="NLP &amp; research: Enzi Muzakki">
+<meta property="og:description" content="Text mining and measured evaluation: what a method really does, compared against a baseline, written up clearly.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a class="brand" href="../index.html">Enzi Muzakki<span>.</span></a>
+<nav class="nav" aria-label="Main"><a href="../index.html#themes">Work</a><a href="../index.html#experience">Experience</a><a href="#contact">Contact</a></nav>
+<a class="btn hot" href="mailto:enzi.muzakki@gmail.com">Email me</a>
+</div></header>
+<main>
+<style>
+.tabs{border-bottom:1px solid var(--rule);background:var(--bg)}
+.tabs .wrap{display:flex;gap:6px;padding-block:10px;white-space:nowrap}
+.tabs a{text-decoration:none;font-size:14px;padding:9px 14px;border-radius:999px;flex:none}
+.tabs a:hover{background:var(--bg2)}
+.tabs a[aria-current]{background:var(--ink);color:var(--bg)}
+.thero{background:var(--band);color:var(--band-ink);padding:clamp(40px,6vw,72px) 0}
+.thero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px}
+.thero h1{color:var(--band-ink);max-width:14ch}
+.thero .lede{color:#c3dde7}
+.thero .stat{margin-top:28px;font:500 17px var(--head)}
+.thero .stat b{color:#ff6aa2;font-size:28px;margin-right:6px}
+.thero h2{font-size:20px;color:var(--band-ink);margin-bottom:12px}
+.thero ul{padding-left:1.1em}
+.thero li{margin:7px 0}
+.tnote{margin-top:16px;font-size:14px;color:#a9cbd8}
+.legend{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 8px}
+@media (max-width:860px){.thero .wrap{grid-template-columns:1fr}}
+</style>
+<nav class="tabs scroll" aria-label="Themes"><div class="wrap"><a href="../scraping/index.html">Data scraping &amp; automation</a><a href="../ai/index.html">LLM, RAG &amp; document AI</a><a href="../analytics/index.html">Analytics, experiments &amp; surveys</a><a href="../risk/index.html">Fraud, risk &amp; anomaly detection</a><a href="../geo/index.html">Geospatial &amp; space</a><a href="../research/index.html" aria-current=page>NLP &amp; research</a><a href="../engineering/index.html">Data engineering &amp; MLOps</a></div></nav>
+<section class="thero"><div class="wrap">
+<div>
+<h1>NLP &amp; research</h1>
+<p class="lede">Text mining and measured evaluation: what a method really does, compared against a baseline, written up clearly.</p>
+<p class="stat"><b>7</b>projects here, 1 with public code or a live demo</p>
+</div>
+<div>
+<h2>What I can do for you</h2>
+<ul><li>Text mining, skill extraction and document similarity</li><li>Knowledge and skill graphs</li><li>Evaluation design: baselines, held-out tests, stability checks</li><li>Research writing and technical reports</li></ul>
+
+</div>
+</div></section>
+<section style="padding-top:40px"><div class="wrap">
+<div class="legend" aria-label="Labels used on projects"><span class="kind live">Live demo</span><span class="kind public">Code on GitHub</span><span class="kind company">Company project, code private</span><span class="kind request">Code on request</span></div>
+<article class="proj" id="thesis">
+<div class="side">
+<span class="kind request">Code on request</span>
+<h3>Do cybersecurity degrees teach what employers need?</h3>
+<span class="org">MSc thesis, ELTE Budapest, 2024–2025</span>
+</div>
+<div class="main">
+<p class="sum">Compares 737 course descriptions from 37 European programmes with the EU&#x27;s 12 official cybersecurity job profiles.</p>
+<div class="cols">
+<div><h4>What I built</h4><ul><li>Collected course descriptions with Selenium and an API</li><li>Extracted 9,346 skills and filtered them to 5,498 relevant ones</li><li>Compared TF-IDF and Doc2Vec representations</li></ul></div>
+<div><h4>Result</h4><ul class="res"><li>Doc2Vec separated cyber from non-cyber courses with F1 0.917</li><li>Incident response and threat intelligence are the least covered roles</li></ul></div>
+</div>
+<ul class="stack" aria-label="Tools"><li>Python</li><li>Selenium</li><li>spaCy</li><li>SkillNER</li><li>Doc2Vec</li><li>TF-IDF</li></ul>
+<p class="links"><a class="btn line" href="https://github.com/enzeeeh/ds-project">Earlier lab paper code</a></p>
+</div>
+</article><article class="proj" id="skill-graph">
+<div class="side">
+<span class="kind request">Code on request</span>
+<h3>Ranking candidates with skill graphs</h3>
+<span class="org">HyperQuark Intelligence Labs, research fellowship, 2026</span>
+</div>
+<div class="main">
+<p class="sum">Team research on ranking job candidates by how well their skills fit a role, using graphs built from real profiles.</p>
+<div class="cols">
+<div><h4>What I built</h4><ul><li>Tested whether graphs built from profiles are stable enough to rely on</li><li>Audited the skill vocabulary and wrote the comparison against the EU&#x27;s ESCO taxonomy</li></ul></div>
+<div><h4>Result</h4><ul class="res"><li>Graph stability: ρ 0.60 for ML engineers, 0.27 for software developers</li><li>Team method beat simple matching on synthetic tests (ρ 0.95–0.98 against 0.55–0.75)</li></ul></div>
+</div>
+<ul class="stack" aria-label="Tools"><li>Python</li><li>NetworkX</li><li>ESCO API</li><li>statistics</li></ul>
+<p class="private">Code and write-up available on request.</p>
+</div>
+</article><article class="proj" id="app-reviews">
+<div class="side">
+<span class="kind company">Company project, code private</span>
+<h3>App review and rating monitoring</h3>
+<span class="org">PT Lippo General Insurance, 2026</span>
+</div>
+<div class="main">
+<p class="sum">Tracks what customers say about four insurance apps on Google Play and the App Store, and raises an alert when something changes.</p>
+<div class="cols">
+<div><h4>What I built</h4><ul><li>Play Store and App Store scrapers into a database that never stores duplicates</li><li>Sentiment and an insurance-specific topic list, built to be explainable</li><li>Five alert rules: rating drop, 1-star spike, review surge, topic cluster, unanswered complaints</li><li>Static HTML dashboard, command-line tool and 17 tests</li></ul></div>
+<div><h4>Result</h4><ul class="res"><li>Found that Google Play splits reviews by language: one language returned only 804 of 1,258 reviews</li><li>Merging languages brought coverage to 100%</li></ul></div>
+</div>
+<ul class="stack" aria-label="Tools"><li>Python</li><li>google-play-scraper</li><li>iTunes API</li><li>SQLite</li><li>pytest</li></ul>
+<p class="private">Built for my employer. Code and data stay private; happy to walk through the approach in a call.</p>
+</div>
+</article><article class="proj" id="playstore-sentiment">
+<div class="side">
+<span class="kind request">Code on request</span>
+<h3>Play Store review sentiment analysis</h3>
+<span class="org">Dicoding course project, 2025</span>
+</div>
+<div class="main">
+<p class="sum">Scraped reviews of popular Indonesian apps and trained models to label each review positive, neutral or negative.</p>
+<div class="cols">
+<div><h4>What I built</h4><ul><li>Collected 19,286 reviews from 9 apps</li><li>Compared several text classifiers on TF-IDF features</li></ul></div>
+<div><h4>Result</h4><ul class="res"><li>TF-IDF with SVM reached 87.2% test accuracy (labels from VADER)</li></ul></div>
+</div>
+<ul class="stack" aria-label="Tools"><li>Python</li><li>google-play-scraper</li><li>scikit-learn</li><li>TF-IDF</li></ul>
+<p class="private">Code and write-up available on request.</p>
+</div>
+</article><article class="proj" id="patih">
+<div class="side">
+<span class="kind request">Code on request</span>
+<h3>Patih: a zero-cost assistant for social-welfare regulations</h3>
+<span class="org">Personal, 2026</span>
+</div>
+<div class="main">
+<p class="sum">Answers questions about Indonesian social-welfare regulations with citations, built to run on free tiers only.</p>
+<div class="cols">
+<div><h4>What I built</h4><ul><li>Hybrid retrieval with parent-document chunks and reciprocal rank fusion</li><li>Falls back across four free LLM providers when one hits its rate limit</li><li>Citation whitelist and checks that the answer keeps the regulation&#x27;s entities and relations</li><li>Compressed embedder from 2.3 GB to 600 MB to fit one free server</li></ul></div>
+<div><h4>Result</h4><ul class="res"><li>Hard failures cut from 19 of 50 to 0 of 50 test questions</li><li>100% correct refusals; 95th-percentile answer time 4.3 seconds</li><li>31-page technical report</li></ul></div>
+</div>
+<ul class="stack" aria-label="Tools"><li>Python</li><li>BM25</li><li>multilingual-e5</li><li>Gemini</li><li>Groq</li><li>Chainlit</li><li>Langfuse</li></ul>
+<p class="private">Code and write-up available on request.</p>
+</div>
+</article><article class="proj" id="causal-lab">
+<div class="side">
+<span class="kind request">Code on request</span>
+<h3>When A/B tests and DiD go wrong: a simulation lab</h3>
+<span class="org">Personal, 2026</span>
+</div>
+<div class="main">
+<p class="sum">Breaks the assumptions behind two common methods on purpose to show how much each one misleads.</p>
+<div class="cols">
+<div><h4>What I built</h4><ul><li>Simulated broken parallel trends for difference-in-differences</li><li>Simulated users influencing each other in an A/B test</li></ul></div>
+<div><h4>Result</h4><ul class="res"><li>DiD absorbs an outside shock one-for-one; A/B bias is about −6% of the effect per 10% of users who interfere</li></ul></div>
+</div>
+<ul class="stack" aria-label="Tools"><li>Python</li><li>NumPy</li><li>statsmodels</li></ul>
+<p class="private">Code and write-up available on request.</p>
+</div>
+</article><article class="proj" id="satellite">
+<div class="side">
+<span class="kind live">Live demo</span>
+<h3>Satellite pass predictor</h3>
+<span class="org">Personal, 2025–2026</span>
+</div>
+<div class="main">
+<p class="sum">Enter your location and a satellite: the app tells you every time it passes overhead and how good each pass is. A study alongside shows when machine learning beats physics, and when it doesn&#x27;t.</p>
+<div class="cols">
+<div><h4>What I built</h4><ul><li>Orbit propagation with SGP4, five chart views and plain-English explanations</li><li>Measured how prediction error grows as orbit data ages</li><li>Tested several ML models against the physics model and kept only what helped</li></ul></div>
+<div><h4>Result</h4><ul class="res"><li>Error grows about 7 km a day as orbit data ages</li><li>Staleness classifier AUC 0.99; a simple baseline beat the error-correction model</li><li>41 tests</li></ul></div>
+</div>
+<ul class="stack" aria-label="Tools"><li>Python</li><li>SGP4</li><li>Plotly</li><li>Streamlit</li><li>scikit-learn</li><li>Groq</li></ul>
+<p class="links"><a class="btn hot" href="https://enzeeeh-satellite-project.streamlit.app/">Open the app</a><a class="btn line" href="https://enzeeeh.github.io/satellite-project/">Results page</a><a class="btn line" href="https://github.com/enzeeeh/satellite-project">View code</a></p>
+</div>
+</article>
+</div></section>
+</main>
+<section class="contact" id="contact"><div class="wrap grid">
+<div>
+<h2>Need data collected, cleaned or modelled?</h2>
+<p>Tell me what you have and what you need at the end. I reply within a day with a plan, a timeline and a price. Available for freelance projects and remote roles.</p>
+</div>
+<dl>
+<div><dt>Email</dt><dd><a href="mailto:enzi.muzakki@gmail.com">enzi.muzakki@gmail.com</a></dd></div>
+<div><dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/enzimuzakki/">linkedin.com/in/enzimuzakki</a></dd></div>
+<div><dt>GitHub</dt><dd><a href="https://github.com/enzeeeh">github.com/enzeeeh</a></dd></div>
+<div><dt>Based in</dt><dd>Indonesia (UTC+7), working remotely with clients anywhere</dd></div>
+</dl>
+</div></section>
+<footer><div class="wrap">
+<span>© 2026 Muhammad Enzi Muzakki</span>
+<span><a href="https://github.com/enzeeeh">GitHub</a> &nbsp; <a href="https://www.linkedin.com/in/enzimuzakki/">LinkedIn</a></span>
+</div></footer>
+</body>
+</html>

@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Data scraping &amp; automation: Enzi Muzakki</title>
+<meta name="claude:search" content="A themed page of a data scientist&#x27;s portfolio covering data scraping &amp; automation. Visitors read each project&#x27;s problem, what was built, the result and the tools, with links to code or live demos where public. Ice-blue and ink design with a hot-pink accent.">
+<meta name="description" content="Websites, marketplaces, app stores and PDFs turned into clean Excel, CSV, Google Sheets or a database, once or on a schedule.">
+<meta property="og:title" content="Data scraping &amp; automation: Enzi Muzakki">
+<meta property="og:description" content="Websites, marketplaces, app stores and PDFs turned into clean Excel, CSV, Google Sheets or a database, once or on a schedule.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a class="brand" href="../index.html">Enzi Muzakki<span>.</span></a>
+<nav class="nav" aria-label="Main"><a href="../index.html#themes">Work</a><a href="../index.html#experience">Experience</a><a href="#contact">Contact</a></nav>
+<a class="btn hot" href="mailto:enzi.muzakki@gmail.com">Email me</a>
+</div></header>
+<main>
+<style>
+.tabs{border-bottom:1px solid var(--rule);background:var(--bg)}
+.tabs .wrap{display:flex;gap:6px;padding-block:10px;white-space:nowrap}
+.tabs a{text-decoration:none;font-size:14px;padding:9px 14px;border-radius:999px;flex:none}
+.tabs a:hover{background:var(--bg2)}
+.tabs a[aria-current]{background:var(--ink);color:var(--bg)}
+.thero{background:var(--band);color:var(--band-ink);padding:clamp(40px,6vw,72px) 0}
+.thero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px}
+.thero h1{color:var(--band-ink);max-width:14ch}
+.thero .lede{color:#c3dde7}
+.thero .stat{margin-top:28px;font:500 17px var(--head)}
+.thero .stat b{color:#ff6aa2;font-size:28px;margin-right:6px}
+.thero h2{font-size:20px;color:var(--band-ink);margin-bottom:12px}
+.thero ul{padding-left:1.1em}
+.thero li{margin:7px 0}
+.tnote{margin-top:16px;font-size:14px;color:#a9cbd8}
+.legend{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 8px}
+@media (max-width:860px){.thero .wrap{grid-template-columns:1fr}}
+</style>
+<nav class="tabs scroll" aria-label="Themes"><div class="wrap"><a href="../scraping/index.html" aria-current=page>Data scraping &amp; automation</a><a href="../ai/index.html">LLM, RAG &amp; document AI</a><a href="../analytics/index.html">Analytics, experiments &amp; surveys</a><a href="../risk/index.html">Fraud, risk &amp; anomaly detection</a><a href="../geo/index.html">Geospatial &amp; space</a><a href="../research/index.html">NLP &amp; research</a><a href="../engineering/index.html">Data engineering &amp; MLOps</a></div></nav>
+<section class="thero"><div class="wrap">
+<div>
+<h1>Data scraping &amp; automation</h1>
+<p class="lede">Websites, marketplaces, app stores and PDFs turned into clean Excel, CSV, Google Sheets or a database, once or on a schedule.</p>
+<p class="stat"><b>11</b>projects here, 5 with public code or a live demo</p>
+</div>
+<div>
+<h2>What I can do for you</h2>
+<ul><li>Scrape static and JavaScript-heavy sites with requests, Selenium or Playwright</li><li>Collect app-store reviews, product catalogues, news and directory listings</li><li>Turn PDFs into editable Excel or Word files</li><li>Clean, de-duplicate and validate the data before you get it</li><li>Deliver to Excel, CSV, Google Sheets, JSON or PostgreSQL</li><li>Schedule runs and send alerts to WhatsApp or email when something matches</li></ul>
+<p class="tnote">I collect public data only, follow each site&#x27;s terms and keep request rates polite.</p>
+</div>
+</div></section>
+<section style="padding-top:40px"><div class="wrap">
+<div class="legend" aria-label="Labels used on projects"><span class="kind live">Live demo</span><span class="kind public">Code on GitHub</span><span class="kind company">Company project, code private</span><span class="kind request">Code on request</span></div>
+<article class="proj" id="wa-scraper">
+<div class="side">
+<span class="kind public">Code on GitHub</span>
+<h3>Scraping system with WhatsApp alerts</h3>
+<span class="org">Personal template, 2025</span>
+</div>
+<div class="main">
+<p class="sum">A complete, reusable system that scrapes websites on a schedule, filters the results and sends a WhatsApp message when something matches.</p>
+<div class="cols">
+<div><h4>What I built</h4><ul><li>Playwright scraper with configurable selectors for several sites</li><li>FastAPI backend with PostgreSQL storage and a filter engine</li><li>WhatsApp notifications through Twilio with message templates</li><li>Next.js dashboard, all packaged with Docker</li></ul></div>
+<div><h4>Result</h4><ul class="res"><li>Runs end to end with one Docker command</li></ul></div>
+</div>
+<ul class="stack" aria-label="Tools"><li>Python</li><li>Playwright</li><li>FastAPI</li><li>PostgreSQL</li><li>Twilio</li><li>Next.js</li><li>Docker</li></ul>
+<p class="links"><a class="btn line" href="https://github.com/enzeeeh/web-scappe-wa-integrated-template">View code</a></p>
+</div>
+</article><article class="proj" id="bisnis-news">
+<div class="side">
+<span class="kind public">Code on GitHub</span>
+<h3>News scraper for bisnis.com</h3>
+<span class="org">Data engineering technical test, 2025</span>
+</div>
+<div class="main">
+<p class="sum">Collects business news articles (title, category, full text, publish date) either live from the homepage or for any past date range.</p>
+<div class="cols">
+<div><h4>What I built</h4><ul><li>Two modes: latest articles on a loop, and backfill by date range</li><li>Retry logic for unreachable pages and ISO date parsing</li><li>JSON output, Docker image and screen recordings of both modes</li></ul></div>
+<div><h4>Result</h4><ul class="res"><li>Live and historical collection from one command-line tool</li></ul></div>
+</div>
+<ul class="stack" aria-label="Tools"><li>Python</li><li>Playwright</li><li>Docker</li><li>JSON</li></ul>
+<p class="links"><a class="btn line" href="https://github.com/enzeeeh/nolimit-test">View code</a></p>
+</div>
+</article><article class="proj" id="tiktok-shop">
+<div class="side">
+<span class="kind public">Code on GitHub</span>
+<h3>TikTok Shop product data API</h3>
+<span class="org">Personal, 2025</span>
+</div>
+<div class="main">
+<p class="sum">A small API that returns product data by shop, by category or for one product, by reading the data the shop pages load themselves.</p>
+<div class="cols">
+<div><h4>What I built</h4><ul><li>Express endpoints for shop, category and product detail</li><li>Headless Chromium captures the page&#x27;s own API responses instead of parsing HTML</li></ul></div>
+<div><h4>Result</h4><ul class="res"><li>Product data as JSON from three simple endpoints</li></ul></div>
+</div>
+<ul class="stack" aria-label="Tools"><li>JavaScript</li><li>Node.js</li><li>Express</li><li>Playwright</li></ul>
+<p class="links"><a class="btn line" href="https://github.com/enzeeeh/tiktok-shop-api">View code</a></p>
+</div>
+</article><article class="proj" id="tripadvisor">
+<div class="side">
+<span class="kind public">Code on GitHub</span>
+<h3>Restaurant directory scraper</h3>
+<span class="org">Freelance-style sample, 2026</span>
+</div>
+<div class="main">
+<p class="sum">Visits every restaurant page in a TripAdvisor city listing and collects name, rating, address, price range, phone and cuisine into Excel.</p>
+<div class="cols">
+<div><h4>What I built</h4><ul><li>Selenium with automatic driver management and explicit waits</li><li>Rotating user agents, graceful handling of missing fields, full logging</li></ul></div>
+<div><h4>Result</h4><ul class="res"><li>A clean Excel dataset of New York City restaurants</li></ul></div>
+</div>
+<ul class="stack" aria-label="Tools"><li>Python</li><li>Selenium</li><li>pandas</li><li>openpyxl</li></ul>
+<p class="links"><a class="btn line" href="https://github.com/enzeeeh/data-entry-project/tree/main/P3_web_to_excel">View code</a></p>
+</div>
+</article><article class="proj" id="pdf-convert">
+<div class="side">
+<span class="kind public">Code on GitHub</span>
+<h3>PDF to Excel and Word conversion</h3>
+<span class="org">Freelance-style sample, 2026</span>
+</div>
+<div class="main">
+<p class="sum">Turns multi-page PDFs into files people can edit: tables into Excel with numbers kept as numbers, and documents into Word with layout preserved.</p>
+<div class="cols">
+<div><h4>What I built</h4><ul><li>Table detection across pages with column structure kept</li><li>Validation of numeric values after extraction</li><li>PDF to .docx conversion that keeps paragraphs and formatting</li></ul></div>
+<div><h4>Result</h4><ul class="res"><li>Editable Excel and Word files from the original PDFs</li></ul></div>
+</div>
+<ul class="stack" aria-label="Tools"><li>Python</li><li>pandas</li><li>openpyxl</li><li>python-docx</li></ul>
+<p class="links"><a class="btn line" href="https://github.com/enzeeeh/data-entry-project/tree/main/P2_pdf_to_excel">PDF to Excel code</a><a class="btn line" href="https://github.com/enzeeeh/data-entry-project/tree/main/P1_pdf_to_word">PDF to Word code</a></p>
+</div>
+</article><article class="proj" id="pharmacy-scraper">
+<div class="side">
+<span class="kind company">Company project, code private</span>
+<h3>Pharmacy catalogue scraper for drug prices</h3>
+<span class="org">PT Lippo General Insurance, 2026</span>
+</div>
+<div class="main">
+<p class="sum">Collected a public online pharmacy catalogue to serve as reference data for matching hospital drug names.</p>
+<div class="cols">
+<div><h4>What I built</h4><ul><li>Concurrent requests with a rate cap so the site is never overloaded</li><li>Resumable: a stopped run continues where it left off</li><li>Fetched only what was needed instead of whole pages</li></ul></div>
+<div><h4>Result</h4><ul class="res"><li>15,850 products in 70 minutes and 4.7 MB, instead of an estimated 8–9 hours and 4.5 GB</li></ul></div>
+</div>
+<ul class="stack" aria-label="Tools"><li>Python</li><li>requests</li><li>BeautifulSoup</li><li>Parquet</li></ul>
+<p class="private">Built for my employer. Code and data stay private; happy to walk through the approach in a call.</p>
+</div>
+</article><article class="proj" id="app-reviews">
+<div class="side">
+<span class="kind company">Company project, code private</span>
+<h3>App review and rating monitoring</h3>
+<span class="org">PT Lippo General Insurance, 2026</span>
+</div>
+<div class="main">
+<p class="sum">Tracks what customers say about four insurance apps on Google Play and the App Store, and raises an alert when something changes.</p>
+<div class="cols">
+<div><h4>What I built</h4><ul><li>Play Store and App Store scrapers into a database that never stores duplicates</li><li>Sentiment and an insurance-specific topic list, built to be explainable</li><li>Five alert rules: rating drop, 1-star spike, review surge, topic cluster, unanswered complaints</li><li>Static HTML dashboard, command-line tool and 17 tests</li></ul></div>
+<div><h4>Result</h4><ul class="res"><li>Found that Google Play splits reviews by language: one language returned only 804 of 1,258 reviews</li><li>Merging languages brought coverage to 100%</li></ul></div>
+</div>
+<ul class="stack" aria-label="Tools"><li>Python</li><li>google-play-scraper</li><li>iTunes API</li><li>SQLite</li><li>pytest</li></ul>
+<p class="private">Built for my employer. Code and data stay private; happy to walk through the approach in a call.</p>
+</div>
+</article><article class="proj" id="playstore-sentiment">
+<div class="side">
+<span class="kind request">Code on request</span>
+<h3>Play Store review sentiment analysis</h3>
+<span class="org">Dicoding course project, 2025</span>
+</div>
+<div class="main">
+<p class="sum">Scraped reviews of popular Indonesian apps and trained models to label each review positive, neutral or negative.</p>
+<div class="cols">
+<div><h4>What I built</h4><ul><li>Collected 19,286 reviews from 9 apps</li><li>Compared several text classifiers on TF-IDF features</li></ul></div>
+<div><h4>Result</h4><ul class="res"><li>TF-IDF with SVM reached 87.2% test accuracy (labels from VADER)</li></ul></div>
+</div>
+<ul class="stack" aria-label="Tools"><li>Python</li><li>google-play-scraper</li><li>scikit-learn</li><li>TF-IDF</li></ul>
+<p class="private">Code and write-up available on request.</p>
+</div>
+</article><article class="proj" id="etl-scrape">
+<div class="side">
+<span class="kind request">Code on request</span>
+<h3>Scrape, clean and load pipeline</h3>
+<span class="org">Dicoding course project, 2025</span>
+</div>
+<div class="main">
+<p class="sum">An end-to-end pipeline that scrapes a product catalogue, cleans it and loads it to CSV, Google Sheets and PostgreSQL.</p>
+<div class="cols">
+<div><h4>What I built</h4><ul><li>Scraped 50 listing pages</li><li>Cleaning and type conversion in separate, tested steps</li><li>Loads to three destinations from the same run</li></ul></div>
+<div><h4>Result</h4><ul class="res"><li>867 clean products; 82 unit tests</li></ul></div>
+</div>
+<ul class="stack" aria-label="Tools"><li>Python</li><li>BeautifulSoup</li><li>pandas</li><li>Google Sheets API</li><li>PostgreSQL</li><li>pytest</li></ul>
+<p class="private">Code and write-up available on request.</p>
+</div>
+</article><article class="proj" id="drug-resolver">
+<div class="side">
+<span class="kind company">Company project, code private</span>
+<h3>Drug-name resolver for hospital invoices</h3>
+<span class="org">PT Lippo General Insurance, 2025–2026</span>
+</div>
+<div class="main">
+<p class="sum">Hospitals write the same medicine hundreds of ways. This system works out the real ingredient behind each invoice line, so prices can be compared across hospitals.</p>
+<div class="cols">
+<div><h4>What I built</h4><ul><li>Replaced an LLM-for-every-name approach with lookups against trusted sources: an online pharmacy catalogue, the national formulary and the national drug registry</li><li>Rules that strip noise words mined from the data itself, plus a fuzzy tier for typos</li><li>An LLM only for the leftover tail, with its answers marked as lower confidence</li><li>A guard that blocks any rule change that would merge two different ingredients</li><li>Runs weekly as a Docker job in Airflow, with a dashboard showing the source of every answer</li></ul></div>
+<div><h4>Result</h4><ul class="res"><li>1.58 million invoice lines, 304,347 different spellings</li><li>Ingredient groups cut from 270,645 to 2,050</li><li>66% of billed volume resolved with zero API calls</li><li>Fuzzy matching chosen over embeddings after a held-out test: 91–94% vs about 59% correct</li></ul></div>
+</div>
+<ul class="stack" aria-label="Tools"><li>Python</li><li>BigQuery</li><li>rapidfuzz</li><li>Groq</li><li>Streamlit</li><li>Airflow</li><li>Docker</li><li>GitLab CI</li></ul>
+<p class="private">Built for my employer. Code and data stay private; happy to walk through the approach in a call.</p>
+</div>
+</article><article class="proj" id="thesis">
+<div class="side">
+<span class="kind request">Code on request</span>
+<h3>Do cybersecurity degrees teach what employers need?</h3>
+<span class="org">MSc thesis, ELTE Budapest, 2024–2025</span>
+</div>
+<div class="main">
+<p class="sum">Compares 737 course descriptions from 37 European programmes with the EU&#x27;s 12 official cybersecurity job profiles.</p>
+<div class="cols">
+<div><h4>What I built</h4><ul><li>Collected course descriptions with Selenium and an API</li><li>Extracted 9,346 skills and filtered them to 5,498 relevant ones</li><li>Compared TF-IDF and Doc2Vec representations</li></ul></div>
+<div><h4>Result</h4><ul class="res"><li>Doc2Vec separated cyber from non-cyber courses with F1 0.917</li><li>Incident response and threat intelligence are the least covered roles</li></ul></div>
+</div>
+<ul class="stack" aria-label="Tools"><li>Python</li><li>Selenium</li><li>spaCy</li><li>SkillNER</li><li>Doc2Vec</li><li>TF-IDF</li></ul>
+<p class="links"><a class="btn line" href="https://github.com/enzeeeh/ds-project">Earlier lab paper code</a></p>
+</div>
+</article>
+</div></section>
+</main>
+<section class="contact" id="contact"><div class="wrap grid">
+<div>
+<h2>Need data collected, cleaned or modelled?</h2>
+<p>Tell me what you have and what you need at the end. I reply within a day with a plan, a timeline and a price. Available for freelance projects and remote roles.</p>
+</div>
+<dl>
+<div><dt>Email</dt><dd><a href="mailto:enzi.muzakki@gmail.com">enzi.muzakki@gmail.com</a></dd></div>
+<div><dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/enzimuzakki/">linkedin.com/in/enzimuzakki</a></dd></div>
+<div><dt>GitHub</dt><dd><a href="https://github.com/enzeeeh">github.com/enzeeeh</a></dd></div>
+<div><dt>Based in</dt><dd>Indonesia (UTC+7), working remotely with clients anywhere</dd></div>
+</dl>
+</div></section>
+<footer><div class="wrap">
+<span>© 2026 Muhammad Enzi Muzakki</span>
+<span><a href="https://github.com/enzeeeh">GitHub</a> &nbsp; <a href="https://www.linkedin.com/in/enzimuzakki/">LinkedIn</a></span>
+</div></footer>
+</body>
+</html>

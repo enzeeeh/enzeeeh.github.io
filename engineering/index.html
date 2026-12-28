@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Data engineering &amp; MLOps: Enzi Muzakki</title>
+<meta name="claude:search" content="A themed page of a data scientist&#x27;s portfolio covering data engineering &amp; mlops. Visitors read each project&#x27;s problem, what was built, the result and the tools, with links to code or live demos where public. Ice-blue and ink design with a hot-pink accent.">
+<meta name="description" content="Pipelines that run every week without babysitting: orchestration, tests, containers, model tracking and deployment.">
+<meta property="og:title" content="Data engineering &amp; MLOps: Enzi Muzakki">
+<meta property="og:description" content="Pipelines that run every week without babysitting: orchestration, tests, containers, model tracking and deployment.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a class="brand" href="../index.html">Enzi Muzakki<span>.</span></a>
+<nav class="nav" aria-label="Main"><a href="../index.html#themes">Work</a><a href="../index.html#experience">Experience</a><a href="#contact">Contact</a></nav>
+<a class="btn hot" href="mailto:enzi.muzakki@gmail.com">Email me</a>
+</div></header>
+<main>
+<style>
+.tabs{border-bottom:1px solid var(--rule);background:var(--bg)}
+.tabs .wrap{display:flex;gap:6px;padding-block:10px;white-space:nowrap}
+.tabs a{text-decoration:none;font-size:14px;padding:9px 14px;border-radius:999px;flex:none}
+.tabs a:hover{background:var(--bg2)}
+.tabs a[aria-current]{background:var(--ink);color:var(--bg)}
+.thero{background:var(--band);color:var(--band-ink);padding:clamp(40px,6vw,72px) 0}
+.thero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px}
+.thero h1{color:var(--band-ink);max-width:14ch}
+.thero .lede{color:#c3dde7}
+.thero .stat{margin-top:28px;font:500 17px var(--head)}
+.thero .stat b{color:#ff6aa2;font-size:28px;margin-right:6px}
+.thero h2{font-size:20px;color:var(--band-ink);margin-bottom:12px}
+.thero ul{padding-left:1.1em}
+.thero li{margin:7px 0}
+.tnote{margin-top:16px;font-size:14px;color:#a9cbd8}
+.legend{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 8px}
+@media (max-width:860px){.thero .wrap{grid-template-columns:1fr}}
+</style>
+<nav class="tabs scroll" aria-label="Themes"><div class="wrap"><a href="../scraping/index.html">Data scraping &amp; automation</a><a href="../ai/index.html">LLM, RAG &amp; document AI</a><a href="../analytics/index.html">Analytics, experiments &amp; surveys</a><a href="../risk/index.html">Fraud, risk &amp; anomaly detection</a><a href="../geo/index.html">Geospatial &amp; space</a><a href="../research/index.html">NLP &amp; research</a><a href="../engineering/index.html" aria-current=page>Data engineering &amp; MLOps</a></div></nav>
+<section class="thero"><div class="wrap">
+<div>
+<h1>Data engineering &amp; MLOps</h1>
+<p class="lede">Pipelines that run every week without babysitting: orchestration, tests, containers, model tracking and deployment.</p>
+<p class="stat"><b>13</b>projects here, 6 with public code or a live demo</p>
+</div>
+<div>
+<h2>What I can do for you</h2>
+<ul><li>ETL and ELT pipelines with Airflow or Dagster</li><li>Data quality checks before data reaches the warehouse</li><li>Docker, CI and experiment tracking (MLflow, Weights &amp; Biases)</li><li>Deploying models as apps and APIs: Streamlit, FastAPI, mobile and browser</li></ul>
+
+</div>
+</div></section>
+<section style="padding-top:40px"><div class="wrap">
+<div class="legend" aria-label="Labels used on projects"><span class="kind live">Live demo</span><span class="kind public">Code on GitHub</span><span class="kind company">Company project, code private</span><span class="kind request">Code on request</span></div>
+<article class="proj" id="dagster">
+<div class="side">
+<span class="kind public">Code on GitHub</span>
+<h3>E-commerce sales pipeline</h3>
+<span class="org">Personal, 2025</span>
+</div>
+<div class="main">
+<p class="sum">Takes raw online-store sales files to a small warehouse and business tables, orchestrated and tested.</p>
+<div class="cols">
+<div><h4>What I built</h4><ul><li>Ingestion with business-rule validation</li><li>DuckDB warehouse and KPI tables</li><li>Dagster jobs with unit and integration tests</li></ul></div>
+<div><h4>Result</h4><ul class="res"><li>One command runs the pipeline from CSV to analysis tables</li></ul></div>
+</div>
+<ul class="stack" aria-label="Tools"><li>Python</li><li>Dagster</li><li>DuckDB</li><li>pytest</li></ul>
+<p class="links"><a class="btn line" href="https://github.com/enzeeeh/ecommerce-data-pipeline-dagster">View code</a></p>
+</div>
+</article><article class="proj" id="coal-etl">
+<div class="side">
+<span class="kind public">Code on GitHub</span>
+<h3>Coal production analytics pipeline</h3>
+<span class="org">AI engineer technical test, 2025</span>
+</div>
+<div class="main">
+<p class="sum">Combines production logs, equipment sensors and weather into daily mining metrics with a dashboard.</p>
+<div class="cols">
+<div><h4>What I built</h4><ul><li>ETL with data fixes and an anomaly log</li><li>Weather data from the Open-Meteo API</li><li>PostgreSQL storage and a Metabase dashboard, all in Docker</li></ul></div>
+<div><h4>Result</h4><ul class="res"><li>Daily production, quality, utilisation and fuel-efficiency metrics</li></ul></div>
+</div>
+<ul class="stack" aria-label="Tools"><li>Python</li><li>PostgreSQL</li><li>Docker</li><li>Metabase</li><li>Open-Meteo</li></ul>
+<p class="links"><a class="btn line" href="https://github.com/enzeeeh/synapsis-challege">View code</a></p>
+</div>
+</article><article class="proj" id="mlops-ci">
+<div class="side">
+<span class="kind public">Code on GitHub</span>
+<h3>Model training with CI and monitoring</h3>
+<span class="org">Dicoding course project, 2026</span>
+</div>
+<div class="main">
+<p class="sum">A churn model that retrains through CI, logs every run and is watched by monitoring with alerts.</p>
+<div class="cols">
+<div><h4>What I built</h4><ul><li>Experiment tracking with MLflow</li><li>Retraining in GitHub Actions</li><li>Served model with five Prometheus metrics, Grafana charts and an alert</li></ul></div>
+<div><h4>Result</h4><ul class="res"><li>Random forest AUC 0.84</li></ul></div>
+</div>
+<ul class="stack" aria-label="Tools"><li>Python</li><li>MLflow</li><li>GitHub Actions</li><li>Prometheus</li><li>Grafana</li></ul>
+<p class="links"><a class="btn line" href="https://github.com/enzeeeh/workflow-ci-enzi">CI workflow code</a></p>
+</div>
+</article><article class="proj" id="app-portal">
+<div class="side">
+<span class="kind company">Company project, code private</span>
+<h3>Single sign-on portal for internal apps</h3>
+<span class="org">PT Lippo General Insurance, 2026</span>
+</div>
+<div class="main">
+<p class="sum">One address where staff log in once and see only the data apps they are allowed to open.</p>
+<div class="cols">
+<div><h4>What I built</h4><ul><li>Traefik and Authelia with access by group and optional two-factor login</li><li>One configuration file generates the services, access rules and routes</li><li>A reusable app template with Microsoft login</li></ul></div>
+<div><h4>Result</h4><ul class="res"><li>Migration plan with rollback for all internal dashboards</li></ul></div>
+</div>
+<ul class="stack" aria-label="Tools"><li>Docker</li><li>Traefik</li><li>Authelia</li><li>GitLab CI</li><li>Streamlit</li></ul>
+<p class="private">Built for my employer. Code and data stay private; happy to walk through the approach in a call.</p>
+</div>
+</article><article class="proj" id="data-validator">
+<div class="side">
+<span class="kind company">Company project, code private</span>
+<h3>Data checks before the warehouse</h3>
+<span class="org">PT Lippo General Insurance, 2026</span>
+</div>
+<div class="main">
+<p class="sum">Checks monthly finance exports for format problems before they are loaded, and writes the fix for each one.</p>
+<div class="cols">
+<div><h4>What I built</h4><ul><li>Schema and format rules for dates, empty values and decimal commas</li><li>Generated SQL fixes per file</li></ul></div>
+<div><h4>Result</h4><ul class="res"><li>Caught format issues in 60 of 60 files before loading</li></ul></div>
+</div>
+<ul class="stack" aria-label="Tools"><li>Python</li><li>pandas</li><li>BigQuery</li></ul>
+<p class="private">Built for my employer. Code and data stay private; happy to walk through the approach in a call.</p>
+</div>
+</article><article class="proj" id="bottle-caps">
+<div class="side">
+<span class="kind public">Code on GitHub</span>
+<h3>Bottle cap detection</h3>
+<span class="org">Personal, 2025</span>
+</div>
+<div class="main">
+<p class="sum">Detects and sorts bottle caps in images, packaged as a small tool with training and tracking built in.</p>
+<div class="cols">
+<div><h4>What I built</h4><ul><li>YOLOv8 compared with custom CNNs</li><li>Command-line tool, configuration file and Docker</li><li>Experiments tracked in Weights &amp; Biases</li></ul></div>
+<div><h4>Result</h4><ul class="res"><li>Compact 6.2 MB model; trained on a small dataset</li></ul></div>
+</div>
+<ul class="stack" aria-label="Tools"><li>Python</li><li>YOLOv8</li><li>PyTorch</li><li>Weights &amp; Biases</li><li>Docker</li></ul>
+<p class="links"><a class="btn line" href="https://github.com/enzeeeh/bottle-caps-detection">View code</a></p>
+</div>
+</article><article class="proj" id="ml-apps">
+<div class="side">
+<span class="kind request">Code on request</span>
+<h3>Machine learning inside apps</h3>
+<span class="org">Dicoding course projects, 2025–2026</span>
+</div>
+<div class="main">
+<p class="sum">The same idea delivered three ways: on a phone, in the browser and as a cloud API.</p>
+<div class="cols">
+<div><h4>What I built</h4><ul><li>Flutter food recogniser running a model on the phone, with recipe details from an LLM</li><li>Browser app running models offline with TensorFlow.js</li><li>Image-classification API on Google Cloud Run</li></ul></div>
+<div><h4>Result</h4><ul class="res"><li>Three deployed apps</li></ul></div>
+</div>
+<ul class="stack" aria-label="Tools"><li>Flutter</li><li>TensorFlow Lite</li><li>TensorFlow.js</li><li>Cloud Run</li></ul>
+<p class="private">Code and write-up available on request.</p>
+</div>
+</article><article class="proj" id="wa-scraper">
+<div class="side">
+<span class="kind public">Code on GitHub</span>
+<h3>Scraping system with WhatsApp alerts</h3>
+<span class="org">Personal template, 2025</span>
+</div>
+<div class="main">
+<p class="sum">A complete, reusable system that scrapes websites on a schedule, filters the results and sends a WhatsApp message when something matches.</p>
+<div class="cols">
+<div><h4>What I built</h4><ul><li>Playwright scraper with configurable selectors for several sites</li><li>FastAPI backend with PostgreSQL storage and a filter engine</li><li>WhatsApp notifications through Twilio with message templates</li><li>Next.js dashboard, all packaged with Docker</li></ul></div>
+<div><h4>Result</h4><ul class="res"><li>Runs end to end with one Docker command</li></ul></div>
+</div>
+<ul class="stack" aria-label="Tools"><li>Python</li><li>Playwright</li><li>FastAPI</li><li>PostgreSQL</li><li>Twilio</li><li>Next.js</li><li>Docker</li></ul>
+<p class="links"><a class="btn line" href="https://github.com/enzeeeh/web-scappe-wa-integrated-template">View code</a></p>
+</div>
+</article><article class="proj" id="pharmacy-scraper">
+<div class="side">
+<span class="kind company">Company project, code private</span>
+<h3>Pharmacy catalogue scraper for drug prices</h3>
+<span class="org">PT Lippo General Insurance, 2026</span>
+</div>
+<div class="main">
+<p class="sum">Collected a public online pharmacy catalogue to serve as reference data for matching hospital drug names.</p>
+<div class="cols">
+<div><h4>What I built</h4><ul><li>Concurrent requests with a rate cap so the site is never overloaded</li><li>Resumable: a stopped run continues where it left off</li><li>Fetched only what was needed instead of whole pages</li></ul></div>
+<div><h4>Result</h4><ul class="res"><li>15,850 products in 70 minutes and 4.7 MB, instead of an estimated 8–9 hours and 4.5 GB</li></ul></div>
+</div>
+<ul class="stack" aria-label="Tools"><li>Python</li><li>requests</li><li>BeautifulSoup</li><li>Parquet</li></ul>
+<p class="private">Built for my employer. Code and data stay private; happy to walk through the approach in a call.</p>
+</div>
+</article><article class="proj" id="etl-scrape">
+<div class="side">
+<span class="kind request">Code on request</span>
+<h3>Scrape, clean and load pipeline</h3>
+<span class="org">Dicoding course project, 2025</span>
+</div>
+<div class="main">
+<p class="sum">An end-to-end pipeline that scrapes a product catalogue, cleans it and loads it to CSV, Google Sheets and PostgreSQL.</p>
+<div class="cols">
+<div><h4>What I built</h4><ul><li>Scraped 50 listing pages</li><li>Cleaning and type conversion in separate, tested steps</li><li>Loads to three destinations from the same run</li></ul></div>
+<div><h4>Result</h4><ul class="res"><li>867 clean products; 82 unit tests</li></ul></div>
+</div>
+<ul class="stack" aria-label="Tools"><li>Python</li><li>BeautifulSoup</li><li>pandas</li><li>Google Sheets API</li><li>PostgreSQL</li><li>pytest</li></ul>
+<p class="private">Code and write-up available on request.</p>
+</div>
+</article><article class="proj" id="drug-resolver">
+<div class="side">
+<span class="kind company">Company project, code private</span>
+<h3>Drug-name resolver for hospital invoices</h3>
+<span class="org">PT Lippo General Insurance, 2025–2026</span>
+</div>
+<div class="main">
+<p class="sum">Hospitals write the same medicine hundreds of ways. This system works out the real ingredient behind each invoice line, so prices can be compared across hospitals.</p>
+<div class="cols">
+<div><h4>What I built</h4><ul><li>Replaced an LLM-for-every-name approach with lookups against trusted sources: an online pharmacy catalogue, the national formulary and the national drug registry</li><li>Rules that strip noise words mined from the data itself, plus a fuzzy tier for typos</li><li>An LLM only for the leftover tail, with its answers marked as lower confidence</li><li>A guard that blocks any rule change that would merge two different ingredients</li><li>Runs weekly as a Docker job in Airflow, with a dashboard showing the source of every answer</li></ul></div>
+<div><h4>Result</h4><ul class="res"><li>1.58 million invoice lines, 304,347 different spellings</li><li>Ingredient groups cut from 270,645 to 2,050</li><li>66% of billed volume resolved with zero API calls</li><li>Fuzzy matching chosen over embeddings after a held-out test: 91–94% vs about 59% correct</li></ul></div>
+</div>
+<ul class="stack" aria-label="Tools"><li>Python</li><li>BigQuery</li><li>rapidfuzz</li><li>Groq</li><li>Streamlit</li><li>Airflow</li><li>Docker</li><li>GitLab CI</li></ul>
+<p class="private">Built for my employer. Code and data stay private; happy to walk through the approach in a call.</p>
+</div>
+</article><article class="proj" id="claim-ocr">
+<div class="side">
+<span class="kind company">Company project, code private</span>
+<h3>Claim document extraction with human review</h3>
+<span class="org">PT Lippo General Insurance, 2025–2026</span>
+</div>
+<div class="main">
+<p class="sum">Reads insurance claim PDFs, from neat digital forms to 28-page scanned hospital bundles, into one standard table, and shows a reviewer only what needs checking.</p>
+<div class="cols">
+<div><h4>What I built</h4><ul><li>Detects the provider and claim type automatically</li><li>Digital forms parsed without AI in 1–4 seconds; scans read with Gemini using a fixed schema per page type</li><li>Validation rules for totals, dates and cross-references; uncertain fields are flagged, never guessed</li><li>Review app with the PDF beside editable fields, an audit trail and an accuracy dashboard</li></ul></div>
+<div><h4>Result</h4><ul class="res"><li>4 document formats in one pipeline</li><li>Test suite grown to 126 passing tests running in 75 seconds</li><li>Development complete; pilot on new claims next</li></ul></div>
+</div>
+<ul class="stack" aria-label="Tools"><li>Python</li><li>Gemini</li><li>PaddleOCR</li><li>PyMuPDF</li><li>Pydantic</li><li>Streamlit</li><li>BigQuery</li></ul>
+<p class="private">Built for my employer. Code and data stay private; happy to walk through the approach in a call.</p>
+</div>
+</article><article class="proj" id="ics-stream">
+<div class="side">
+<span class="kind public">Code on GitHub</span>
+<h3>Real-time anomaly detection for industrial sensors</h3>
+<span class="org">ELTE MSc coursework, 2024</span>
+</div>
+<div class="main">
+<p class="sum">Streams industrial control-system sensor data through a live pipeline and flags unusual behaviour as it happens.</p>
+<div class="cols">
+<div><h4>What I built</h4><ul><li>Kafka producer and consumer with Spark Streaming, on the HAI industrial sensor dataset</li><li>LSTM and 1D-CNN detectors on the SWaT water-treatment testbed, tuned to keep false alarms low</li><li>Live charts in InfluxDB and Grafana</li></ul></div>
+<div><h4>Result</h4><ul class="res"><li>Working streaming pipeline from sensor file to live dashboard</li></ul></div>
+</div>
+<ul class="stack" aria-label="Tools"><li>Python</li><li>Kafka</li><li>Spark</li><li>TensorFlow</li><li>InfluxDB</li><li>Grafana</li><li>Docker</li></ul>
+<p class="links"><a class="btn line" href="https://github.com/enzeeeh/datastream_project">View code</a></p>
+</div>
+</article>
+</div></section>
+</main>
+<section class="contact" id="contact"><div class="wrap grid">
+<div>
+<h2>Need data collected, cleaned or modelled?</h2>
+<p>Tell me what you have and what you need at the end. I reply within a day with a plan, a timeline and a price. Available for freelance projects and remote roles.</p>
+</div>
+<dl>
+<div><dt>Email</dt><dd><a href="mailto:enzi.muzakki@gmail.com">enzi.muzakki@gmail.com</a></dd></div>
+<div><dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/enzimuzakki/">linkedin.com/in/enzimuzakki</a></dd></div>
+<div><dt>GitHub</dt><dd><a href="https://github.com/enzeeeh">github.com/enzeeeh</a></dd></div>
+<div><dt>Based in</dt><dd>Indonesia (UTC+7), working remotely with clients anywhere</dd></div>
+</dl>
+</div></section>
+<footer><div class="wrap">
+<span>© 2026 Muhammad Enzi Muzakki</span>
+<span><a href="https://github.com/enzeeeh">GitHub</a> &nbsp; <a href="https://www.linkedin.com/in/enzimuzakki/">LinkedIn</a></span>
+</div></footer>
+</body>
+</html>
