@@ -1,22 +1,27 @@
 /* Enzi Muzakki portfolio. Ice ground, deep ink, one hot-pink accent. */
 :root{
   color-scheme:light dark;
-  --bg:light-dark(#dff1f7,#06222e);
-  --bg2:light-dark(#cbe7f1,#0b3040);
-  --paper:light-dark(#f4fbfd,#0a2a38);
-  --ink:light-dark(#06222e,#dff1f7);
-  --soft:light-dark(#2d4f5c,#a9cbd8);
-  --rule:light-dark(#9cc6d4,#21495a);
-  --hot:#ff2e7e;
-  --hot-ink:light-dark(#c4004f,#ff6aa2);
-  --band:#06222e; --band-ink:#dff1f7;
+  /* Forest to lime: the green half of the viridis data colour scale */
+  --v1:light-dark(#14532d,#3a9a63); --v2:#21918c; --v3:#3bb273; --v4:#7ad151; --v5:#c2e23a;
+  --bg:light-dark(#ffffff,#0b1f15);
+  --bg2:light-dark(#eaf3ed,#173225);
+  --paper:light-dark(#f5faf6,#10271b);
+  --ink:light-dark(#0f2b1e,#e6f4ea);
+  --soft:light-dark(#4d6357,#a7c4b2);
+  --rule:light-dark(#d9e6dd,#25473a);
+  --act:light-dark(#14532d,#c2e23a);
+  --act-hover:light-dark(#1d6b3c,#d4ef5a);
+  --on-act:light-dark(#ffffff,#0f2b1e);
+  --hi:#21918c;
+  --hi-ink:light-dark(#17706c,#7ad151);
+  --band:light-dark(#0f2b1e,#06140d); --band-ink:#e6f4ea; --band-soft:#a7c4b2; --band-rule:#2a4a3c; --band-hi:#c2e23a;
+  --contact:light-dark(#14532d,#173a28);
   --head:"Space Grotesk",system-ui,sans-serif;
   --body:"Inter",system-ui,sans-serif;
   --w:1200px;
 }
 :root[data-theme=light]{color-scheme:light}
-:root[data-theme=dark]{color-scheme:dark;--band:#021820}
-@media (prefers-color-scheme:dark){:root:not([data-theme=light]){--band:#021820}}
+:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:80px}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 var(--body);overflow-x:clip;-webkit-font-smoothing:antialiased}
@@ -27,7 +32,7 @@ h3{font-size:22px;line-height:1.2}
 h4{font-size:15px;font-weight:600;color:var(--soft);margin-bottom:6px}
 p{margin:0}
 a{color:inherit}
-a:focus-visible,button:focus-visible{outline:3px solid var(--hot);outline-offset:3px;border-radius:4px}
+a:focus-visible,button:focus-visible{outline:3px solid var(--hi);outline-offset:3px;border-radius:4px}
 ul{margin:0;padding-left:1.1em}
 li{margin:3px 0}
 .wrap{max-width:var(--w);margin:0 auto;padding:0 clamp(16px,4vw,40px)}
@@ -38,15 +43,15 @@ li{margin:3px 0}
 .top{position:sticky;top:0;z-index:10;background:var(--bg);border-bottom:1px solid var(--rule)}
 .top .wrap{display:flex;align-items:center;gap:20px;min-height:64px;flex-wrap:wrap}
 .brand{font-family:var(--head);font-weight:600;font-size:18px;text-decoration:none;margin-right:auto}
-.brand span{color:var(--hot-ink)}
+.brand span{color:var(--hi)}
 .nav{display:flex;gap:4px;flex-wrap:wrap}
 .nav a{text-decoration:none;font-size:15px;padding:10px 12px;border-radius:8px}
 .nav a:hover{background:var(--bg2)}
 .btn{display:inline-flex;align-items:center;min-height:44px;padding:10px 18px;border-radius:999px;font-weight:600;font-size:15px;text-decoration:none;border:2px solid var(--ink)}
-.btn.hot{background:var(--hot);border-color:var(--hot);color:#fff}
-.btn.hot:hover{background:#e0145f;border-color:#e0145f}
+.btn.hot{background:var(--act);border-color:var(--act);color:var(--on-act)}
+.btn.hot:hover{background:var(--act-hover);border-color:var(--act-hover)}
 .btn.line:hover{background:var(--ink);color:var(--bg)}
-@media (max-width:640px){.nav a{padding:10px 8px;font-size:14px}.brand{width:100%}}
+@media (max-width:640px){.nav a{padding:10px 8px;font-size:14px}.brand{width:100%}.top .btn.hot{display:none}}
 
 /* section rhythm */
 section{padding:clamp(48px,7vw,88px) 0}
@@ -54,11 +59,12 @@ section{padding:clamp(48px,7vw,88px) 0}
 .sechead{display:flex;justify-content:space-between;align-items:end;gap:24px;flex-wrap:wrap;margin-bottom:32px}
 
 /* footer + contact band */
-.contact{background:var(--hot);color:#1a0010;padding:clamp(48px,7vw,80px) 0}
-.contact h2{color:#1a0010;max-width:18ch}
+.contact{background:var(--contact);color:#fff;padding:clamp(48px,7vw,80px) 0}
+.contact h2{color:#fff;max-width:18ch}
+.contact dd a{color:var(--v5)}
 .contact .grid{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:40px;align-items:end}
 .contact dl{margin:0;display:grid;gap:14px}
-.contact dt{font-size:14px;font-weight:600;opacity:.8}
+.contact dt{font-size:14px;font-weight:600;color:#cfe5d7}
 .contact dd{margin:0;font-family:var(--head);font-size:clamp(18px,2vw,22px);overflow-wrap:anywhere}
 .contact dd a{text-decoration-thickness:2px;text-underline-offset:4px}
 .contact p{margin-top:16px;font-size:17px;max-width:46ch}
@@ -74,13 +80,13 @@ footer a{color:var(--band-ink)}
 .proj .org{font-size:14px;color:var(--soft)}
 .proj .sum{font-size:17px;max-width:68ch}
 .proj .cols{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:24px;margin-top:18px}
-.proj .res li::marker{color:var(--hot-ink)}
+.proj .res li::marker{color:var(--hi)}
 .proj .res li{font-weight:500}
 .proj .main{display:flex;flex-direction:column}
 @media (max-width:820px){.proj{grid-template-columns:1fr}.proj .cols{grid-template-columns:1fr}}
 .kind{display:inline-flex;align-self:start;align-items:center;gap:8px;font-size:13px;font-weight:600;padding:5px 11px;border-radius:999px;border:1.5px solid var(--ink)}
 .kind::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--ink)}
-.kind.live{background:var(--hot);border-color:var(--hot);color:#fff}
+.kind.live{background:var(--hi);border-color:var(--hi);color:#fff}
 .kind.live::before{background:#fff}
 .kind.company{border-style:dashed}
 .kind.company::before{background:transparent;border:1.5px solid var(--ink)}
@@ -90,3 +96,9 @@ footer a{color:var(--band-ink)}
 .links{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
 .links a{min-height:40px;font-size:14px;padding:8px 16px}
 .private{margin-top:18px;font-size:14px;color:var(--soft)}
+.mode{width:44px;height:44px;border-radius:50%;border:1.5px solid var(--rule);background:transparent;color:var(--ink);display:inline-grid;place-items:center;cursor:pointer;padding:0}
+.mode:hover{background:var(--bg2)}
+.mode svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round}
+.mode .sun{display:none}
+.mode[data-mode=dark] .sun{display:block}
+.mode[data-mode=dark] .moon{display:none}
